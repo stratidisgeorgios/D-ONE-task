@@ -1,0 +1,1201 @@
+product_code,product_name,category,article_type,size,color,unit_price,stock_quantity,reorder_level,supplier,is_active
+SCK1024-XS-BLK,Herrenstrümpfe Business Classic,Herren,Socks,XS,Black,8.9,1673,130,SUP344,true
+SCK1024-XS-WHT,Herrenstrümpfe Business Classic,Herren,Socks,XS,White,8.9,1072,126,SUP568,true
+SCK1024-XS-GRY,Herrenstrümpfe Business Classic,Herren,Socks,XS,Grey,8.9,594,52,SUP569,true
+SCK1024-XS-NVY,Herrenstrümpfe Business Classic,Herren,Socks,XS,Navy,8.9,4612,75,SUP175,true
+SCK1024-XS-BEI,Herrenstrümpfe Business Classic,Herren,Socks,XS,Beige,8.9,4144,117,SUP235,false
+SCK1024-XS-RED,Herrenstrümpfe Business Classic,Herren,Socks,XS,Red,8.9,563,112,SUP478,true
+SCK1024-XS-BLU,Herrenstrümpfe Business Classic,Herren,Socks,XS,Blue,8.9,3589,189,SUP820,true
+SCK1024-XS-GRN,Herrenstrümpfe Business Classic,Herren,Socks,XS,Green,8.9,4333,52,SUP783,true
+SCK1024-S-BLK,Herrenstrümpfe Business Classic,Herren,Socks,S,Black,8.9,2452,76,SUP999,true
+SCK1024-S-WHT,Herrenstrümpfe Business Classic,Herren,Socks,S,White,8.9,945,77,SUP860,true
+SCK1024-S-GRY,Herrenstrümpfe Business Classic,Herren,Socks,S,Grey,8.9,2231,122,SUP719,true
+SCK1024-S-NVY,Herrenstrümpfe Business Classic,Herren,Socks,S,Navy,8.9,2808,102,SUP803,true
+SCK1024-S-BEI,Herrenstrümpfe Business Classic,Herren,Socks,S,Beige,8.9,2162,179,SUP600,true
+SCK1024-S-RED,Herrenstrümpfe Business Classic,Herren,Socks,S,Red,8.9,416,73,SUP749,true
+SCK1024-S-BLU,Herrenstrümpfe Business Classic,Herren,Socks,S,Blue,8.9,2266,61,SUP103,true
+SCK1024-S-GRN,Herrenstrümpfe Business Classic,Herren,Socks,S,Green,8.9,1071,117,SUP265,true
+SCK1024-M-BLK,Herrenstrümpfe Business Classic,Herren,Socks,M,Black,8.9,4519,159,SUP674,true
+SCK1024-M-WHT,Herrenstrümpfe Business Classic,Herren,Socks,M,White,8.9,616,88,SUP658,true
+SCK1024-M-GRY,Herrenstrümpfe Business Classic,Herren,Socks,M,Grey,8.9,3024,199,SUP665,true
+SCK1024-M-NVY,Herrenstrümpfe Business Classic,Herren,Socks,M,Navy,8.9,1044,60,SUP415,true
+SCK1024-M-BEI,Herrenstrümpfe Business Classic,Herren,Socks,M,Beige,8.9,326,141,SUP315,true
+SCK1024-M-RED,Herrenstrümpfe Business Classic,Herren,Socks,M,Red,8.9,842,140,SUP898,true
+SCK1024-M-BLU,Herrenstrümpfe Business Classic,Herren,Socks,M,Blue,8.9,3329,89,SUP342,true
+SCK1024-M-GRN,Herrenstrümpfe Business Classic,Herren,Socks,M,Green,8.9,1450,155,SUP125,true
+SCK1024-L-BLK,Herrenstrümpfe Business Classic,Herren,Socks,L,Black,8.9,2721,155,SUP921,true
+SCK1024-L-WHT,Herrenstrümpfe Business Classic,Herren,Socks,L,White,8.9,2032,118,SUP263,true
+SCK1024-L-GRY,Herrenstrümpfe Business Classic,Herren,Socks,L,Grey,8.9,885,147,SUP993,true
+SCK1024-L-NVY,Herrenstrümpfe Business Classic,Herren,Socks,L,Navy,8.9,3855,106,SUP304,true
+SCK1024-L-BEI,Herrenstrümpfe Business Classic,Herren,Socks,L,Beige,8.9,3770,139,SUP412,true
+SCK1024-L-RED,Herrenstrümpfe Business Classic,Herren,Socks,L,Red,8.9,1864,107,SUP124,true
+SCK1024-L-BLU,Herrenstrümpfe Business Classic,Herren,Socks,L,Blue,8.9,3264,134,SUP385,true
+SCK1024-L-GRN,Herrenstrümpfe Business Classic,Herren,Socks,L,Green,8.9,2286,139,SUP756,true
+SCK1024-XL-BLK,Herrenstrümpfe Business Classic,Herren,Socks,XL,Black,8.9,4392,134,SUP128,true
+SCK1024-XL-WHT,Herrenstrümpfe Business Classic,Herren,Socks,XL,White,8.9,2139,95,SUP694,false
+SCK1024-XL-GRY,Herrenstrümpfe Business Classic,Herren,Socks,XL,Grey,8.9,2174,59,SUP211,true
+SCK1024-XL-NVY,Herrenstrümpfe Business Classic,Herren,Socks,XL,Navy,8.9,2831,130,SUP546,true
+SCK1024-XL-BEI,Herrenstrümpfe Business Classic,Herren,Socks,XL,Beige,8.9,4189,79,SUP494,true
+SCK1024-XL-RED,Herrenstrümpfe Business Classic,Herren,Socks,XL,Red,8.9,1557,115,SUP145,true
+SCK1024-XL-BLU,Herrenstrümpfe Business Classic,Herren,Socks,XL,Blue,8.9,13,183,SUP925,true
+SCK1024-XL-GRN,Herrenstrümpfe Business Classic,Herren,Socks,XL,Green,8.9,1614,143,SUP541,true
+SCK1142-XS-BLK,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Black,12.5,2704,130,SUP779,true
+SCK1142-XS-WHT,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,White,12.5,2460,179,SUP416,true
+SCK1142-XS-GRY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Grey,12.5,2672,153,SUP813,true
+SCK1142-XS-NVY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Navy,12.5,1042,99,SUP530,true
+SCK1142-XS-BEI,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Beige,12.5,3105,94,SUP730,true
+SCK1142-XS-RED,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Red,12.5,3326,190,SUP953,true
+SCK1142-XS-BLU,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Blue,12.5,2350,103,SUP540,true
+SCK1142-XS-GRN,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XS,Green,12.5,4969,132,SUP576,true
+SCK1142-S-BLK,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Black,12.5,1750,180,SUP584,true
+SCK1142-S-WHT,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,White,12.5,1390,71,SUP390,true
+SCK1142-S-GRY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Grey,12.5,2745,73,SUP938,false
+SCK1142-S-NVY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Navy,12.5,1924,129,SUP330,true
+SCK1142-S-BEI,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Beige,12.5,1207,56,SUP147,true
+SCK1142-S-RED,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Red,12.5,3892,68,SUP566,true
+SCK1142-S-BLU,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Blue,12.5,4715,99,SUP835,true
+SCK1142-S-GRN,Damenstrümpfe Bio-Baumwolle,Damen,Socks,S,Green,12.5,4049,152,SUP349,true
+SCK1142-M-BLK,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Black,12.5,45,77,SUP897,true
+SCK1142-M-WHT,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,White,12.5,1440,182,SUP575,true
+SCK1142-M-GRY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Grey,12.5,2041,81,SUP567,true
+SCK1142-M-NVY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Navy,12.5,3806,185,SUP672,true
+SCK1142-M-BEI,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Beige,12.5,3625,179,SUP536,true
+SCK1142-M-RED,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Red,12.5,4488,164,SUP262,true
+SCK1142-M-BLU,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Blue,12.5,3888,165,SUP365,true
+SCK1142-M-GRN,Damenstrümpfe Bio-Baumwolle,Damen,Socks,M,Green,12.5,2271,183,SUP596,true
+SCK1142-L-BLK,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Black,12.5,2249,162,SUP179,true
+SCK1142-L-WHT,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,White,12.5,1920,119,SUP443,true
+SCK1142-L-GRY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Grey,12.5,4424,70,SUP241,true
+SCK1142-L-NVY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Navy,12.5,3137,89,SUP823,true
+SCK1142-L-BEI,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Beige,12.5,3398,154,SUP438,true
+SCK1142-L-RED,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Red,12.5,3406,65,SUP311,true
+SCK1142-L-BLU,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Blue,12.5,3190,199,SUP812,true
+SCK1142-L-GRN,Damenstrümpfe Bio-Baumwolle,Damen,Socks,L,Green,12.5,4716,147,SUP588,true
+SCK1142-XL-BLK,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Black,12.5,2881,126,SUP871,true
+SCK1142-XL-WHT,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,White,12.5,3432,187,SUP865,true
+SCK1142-XL-GRY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Grey,12.5,4941,106,SUP599,true
+SCK1142-XL-NVY,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Navy,12.5,3570,174,SUP129,true
+SCK1142-XL-BEI,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Beige,12.5,3312,92,SUP960,true
+SCK1142-XL-RED,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Red,12.5,1045,186,SUP127,false
+SCK1142-XL-BLU,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Blue,12.5,4848,194,SUP778,true
+SCK1142-XL-GRN,Damenstrümpfe Bio-Baumwolle,Damen,Socks,XL,Green,12.5,3511,84,SUP987,true
+CHS2201-XS-BLK,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Black,24.9,411,116,SUP488,true
+CHS2201-XS-WHT,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,White,24.9,3724,133,SUP445,true
+CHS2201-XS-GRY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Grey,24.9,3105,121,SUP870,false
+CHS2201-XS-NVY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Navy,24.9,3453,114,SUP954,true
+CHS2201-XS-BEI,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Beige,24.9,158,188,SUP153,false
+CHS2201-XS-RED,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Red,24.9,2866,107,SUP765,true
+CHS2201-XS-BLU,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Blue,24.9,329,57,SUP353,true
+CHS2201-XS-GRN,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XS,Green,24.9,166,89,SUP344,true
+CHS2201-S-BLK,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Black,24.9,937,194,SUP323,true
+CHS2201-S-WHT,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,White,24.9,2099,144,SUP271,true
+CHS2201-S-GRY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Grey,24.9,938,91,SUP418,true
+CHS2201-S-NVY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Navy,24.9,210,129,SUP689,true
+CHS2201-S-BEI,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Beige,24.9,3074,151,SUP832,true
+CHS2201-S-RED,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Red,24.9,4850,112,SUP204,true
+CHS2201-S-BLU,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Blue,24.9,2470,80,SUP915,false
+CHS2201-S-GRN,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,S,Green,24.9,336,138,SUP645,true
+CHS2201-M-BLK,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Black,24.9,3035,67,SUP618,true
+CHS2201-M-WHT,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,White,24.9,103,157,SUP942,true
+CHS2201-M-GRY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Grey,24.9,3551,142,SUP750,true
+CHS2201-M-NVY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Navy,24.9,3766,89,SUP545,true
+CHS2201-M-BEI,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Beige,24.9,4274,119,SUP730,true
+CHS2201-M-RED,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Red,24.9,4408,173,SUP576,true
+CHS2201-M-BLU,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Blue,24.9,4853,118,SUP430,true
+CHS2201-M-GRN,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,M,Green,24.9,709,121,SUP561,true
+CHS2201-L-BLK,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Black,24.9,3806,195,SUP724,true
+CHS2201-L-WHT,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,White,24.9,2755,57,SUP606,true
+CHS2201-L-GRY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Grey,24.9,1489,174,SUP317,true
+CHS2201-L-NVY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Navy,24.9,2116,137,SUP386,true
+CHS2201-L-BEI,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Beige,24.9,2263,192,SUP110,true
+CHS2201-L-RED,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Red,24.9,1565,71,SUP347,true
+CHS2201-L-BLU,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Blue,24.9,4002,192,SUP876,true
+CHS2201-L-GRN,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,L,Green,24.9,3900,175,SUP558,true
+CHS2201-XL-BLK,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Black,24.9,762,125,SUP326,true
+CHS2201-XL-WHT,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,White,24.9,1993,128,SUP779,true
+CHS2201-XL-GRY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Grey,24.9,3876,191,SUP643,true
+CHS2201-XL-NVY,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Navy,24.9,4508,134,SUP460,true
+CHS2201-XL-BEI,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Beige,24.9,2219,128,SUP357,true
+CHS2201-XL-RED,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Red,24.9,1577,130,SUP222,true
+CHS2201-XL-BLU,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Blue,24.9,1516,99,SUP321,true
+CHS2201-XL-GRN,Kompressionsstrümpfe Schwarz M,Kompression,Chaussette,XL,Green,24.9,2265,200,SUP878,true
+SCK3308-XS-BLK,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Black,14.9,2318,75,SUP952,true
+SCK3308-XS-WHT,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,White,14.9,1863,142,SUP283,true
+SCK3308-XS-GRY,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Grey,14.9,4375,82,SUP380,true
+SCK3308-XS-NVY,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Navy,14.9,446,191,SUP399,true
+SCK3308-XS-BEI,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Beige,14.9,1034,175,SUP205,true
+SCK3308-XS-RED,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Red,14.9,4702,122,SUP580,true
+SCK3308-XS-BLU,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Blue,14.9,2791,97,SUP152,true
+SCK3308-XS-GRN,Sportsocken Coolmax 3er-Pack,Sport,Socks,XS,Green,14.9,3913,79,SUP941,true
+SCK3308-S-BLK,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Black,14.9,4028,68,SUP690,true
+SCK3308-S-WHT,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,White,14.9,439,88,SUP252,true
+SCK3308-S-GRY,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Grey,14.9,2489,71,SUP354,true
+SCK3308-S-NVY,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Navy,14.9,3409,107,SUP894,true
+SCK3308-S-BEI,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Beige,14.9,3690,163,SUP404,true
+SCK3308-S-RED,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Red,14.9,3512,128,SUP682,true
+SCK3308-S-BLU,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Blue,14.9,4994,75,SUP881,true
+SCK3308-S-GRN,Sportsocken Coolmax 3er-Pack,Sport,Socks,S,Green,14.9,1728,117,SUP776,true
+SCK3308-M-BLK,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Black,14.9,1964,94,SUP665,true
+SCK3308-M-WHT,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,White,14.9,21,154,SUP561,true
+SCK3308-M-GRY,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Grey,14.9,3849,124,SUP133,true
+SCK3308-M-NVY,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Navy,14.9,2316,166,SUP172,true
+SCK3308-M-BEI,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Beige,14.9,2167,200,SUP777,true
+SCK3308-M-RED,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Red,14.9,1620,158,SUP217,true
+SCK3308-M-BLU,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Blue,14.9,1220,118,SUP946,true
+SCK3308-M-GRN,Sportsocken Coolmax 3er-Pack,Sport,Socks,M,Green,14.9,488,92,SUP911,true
+SCK3308-L-BLK,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Black,14.9,4662,123,SUP549,true
+SCK3308-L-WHT,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,White,14.9,2491,153,SUP378,true
+SCK3308-L-GRY,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Grey,14.9,4045,162,SUP182,true
+SCK3308-L-NVY,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Navy,14.9,3539,132,SUP718,true
+SCK3308-L-BEI,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Beige,14.9,748,108,SUP790,true
+SCK3308-L-RED,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Red,14.9,4712,200,SUP121,false
+SCK3308-L-BLU,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Blue,14.9,2207,197,SUP141,true
+SCK3308-L-GRN,Sportsocken Coolmax 3er-Pack,Sport,Socks,L,Green,14.9,1435,170,SUP631,true
+SCK3308-XL-BLK,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Black,14.9,2278,96,SUP699,true
+SCK3308-XL-WHT,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,White,14.9,4028,73,SUP581,true
+SCK3308-XL-GRY,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Grey,14.9,2730,132,SUP786,true
+SCK3308-XL-NVY,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Navy,14.9,1317,134,SUP521,true
+SCK3308-XL-BEI,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Beige,14.9,2361,152,SUP933,true
+SCK3308-XL-RED,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Red,14.9,300,166,SUP190,true
+SCK3308-XL-BLU,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Blue,14.9,2648,79,SUP891,true
+SCK3308-XL-GRN,Sportsocken Coolmax 3er-Pack,Sport,Socks,XL,Green,14.9,4215,50,SUP773,true
+CHS4521-XS-BLK,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Black,9.9,3784,155,SUP155,true
+CHS4521-XS-WHT,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,White,9.9,2963,177,SUP740,true
+CHS4521-XS-GRY,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Grey,9.9,422,102,SUP373,true
+CHS4521-XS-NVY,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Navy,9.9,2359,162,SUP815,true
+CHS4521-XS-BEI,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Beige,9.9,236,111,SUP826,true
+CHS4521-XS-RED,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Red,9.9,4512,53,SUP665,true
+CHS4521-XS-BLU,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Blue,9.9,1840,79,SUP572,false
+CHS4521-XS-GRN,Chaussettes Femme Coton Doux,Damen,Chaussette,XS,Green,9.9,1261,177,SUP833,true
+CHS4521-S-BLK,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Black,9.9,2239,156,SUP954,true
+CHS4521-S-WHT,Chaussettes Femme Coton Doux,Damen,Chaussette,S,White,9.9,3868,112,SUP567,true
+CHS4521-S-GRY,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Grey,9.9,3142,98,SUP713,true
+CHS4521-S-NVY,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Navy,9.9,1118,67,SUP382,true
+CHS4521-S-BEI,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Beige,9.9,3399,137,SUP906,true
+CHS4521-S-RED,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Red,9.9,21,122,SUP843,true
+CHS4521-S-BLU,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Blue,9.9,4808,198,SUP775,true
+CHS4521-S-GRN,Chaussettes Femme Coton Doux,Damen,Chaussette,S,Green,9.9,1217,164,SUP651,true
+CHS4521-M-BLK,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Black,9.9,2723,191,SUP881,true
+CHS4521-M-WHT,Chaussettes Femme Coton Doux,Damen,Chaussette,M,White,9.9,3730,132,SUP990,true
+CHS4521-M-GRY,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Grey,9.9,1956,196,SUP492,true
+CHS4521-M-NVY,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Navy,9.9,3365,61,SUP425,true
+CHS4521-M-BEI,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Beige,9.9,3123,148,SUP779,true
+CHS4521-M-RED,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Red,9.9,1246,176,SUP137,true
+CHS4521-M-BLU,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Blue,9.9,4834,134,SUP990,true
+CHS4521-M-GRN,Chaussettes Femme Coton Doux,Damen,Chaussette,M,Green,9.9,3606,75,SUP638,false
+CHS4521-L-BLK,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Black,9.9,125,86,SUP519,true
+CHS4521-L-WHT,Chaussettes Femme Coton Doux,Damen,Chaussette,L,White,9.9,1264,69,SUP580,true
+CHS4521-L-GRY,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Grey,9.9,2171,136,SUP738,true
+CHS4521-L-NVY,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Navy,9.9,657,134,SUP972,true
+CHS4521-L-BEI,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Beige,9.9,4371,147,SUP424,true
+CHS4521-L-RED,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Red,9.9,3997,188,SUP136,true
+CHS4521-L-BLU,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Blue,9.9,1923,123,SUP332,true
+CHS4521-L-GRN,Chaussettes Femme Coton Doux,Damen,Chaussette,L,Green,9.9,3555,75,SUP878,true
+CHS4521-XL-BLK,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Black,9.9,823,163,SUP270,true
+CHS4521-XL-WHT,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,White,9.9,237,61,SUP432,true
+CHS4521-XL-GRY,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Grey,9.9,2403,141,SUP483,true
+CHS4521-XL-NVY,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Navy,9.9,2000,185,SUP521,true
+CHS4521-XL-BEI,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Beige,9.9,1475,93,SUP279,true
+CHS4521-XL-RED,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Red,9.9,3133,111,SUP609,false
+CHS4521-XL-BLU,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Blue,9.9,1172,109,SUP572,true
+CHS4521-XL-GRN,Chaussettes Femme Coton Doux,Damen,Chaussette,XL,Green,9.9,3764,115,SUP782,true
+SCK5012-XS-BLK,Wandersocken Merinowolle,Outdoor,Socks,XS,Black,18.5,3811,123,SUP793,true
+SCK5012-XS-WHT,Wandersocken Merinowolle,Outdoor,Socks,XS,White,18.5,605,163,SUP453,false
+SCK5012-XS-GRY,Wandersocken Merinowolle,Outdoor,Socks,XS,Grey,18.5,2450,158,SUP806,true
+SCK5012-XS-NVY,Wandersocken Merinowolle,Outdoor,Socks,XS,Navy,18.5,2474,100,SUP493,true
+SCK5012-XS-BEI,Wandersocken Merinowolle,Outdoor,Socks,XS,Beige,18.5,873,110,SUP490,true
+SCK5012-XS-RED,Wandersocken Merinowolle,Outdoor,Socks,XS,Red,18.5,4708,125,SUP816,true
+SCK5012-XS-BLU,Wandersocken Merinowolle,Outdoor,Socks,XS,Blue,18.5,3242,120,SUP108,true
+SCK5012-XS-GRN,Wandersocken Merinowolle,Outdoor,Socks,XS,Green,18.5,401,177,SUP952,false
+SCK5012-S-BLK,Wandersocken Merinowolle,Outdoor,Socks,S,Black,18.5,2344,108,SUP721,true
+SCK5012-S-WHT,Wandersocken Merinowolle,Outdoor,Socks,S,White,18.5,1794,98,SUP735,true
+SCK5012-S-GRY,Wandersocken Merinowolle,Outdoor,Socks,S,Grey,18.5,1120,74,SUP742,true
+SCK5012-S-NVY,Wandersocken Merinowolle,Outdoor,Socks,S,Navy,18.5,2530,162,SUP134,true
+SCK5012-S-BEI,Wandersocken Merinowolle,Outdoor,Socks,S,Beige,18.5,1076,73,SUP402,true
+SCK5012-S-RED,Wandersocken Merinowolle,Outdoor,Socks,S,Red,18.5,3403,94,SUP305,true
+SCK5012-S-BLU,Wandersocken Merinowolle,Outdoor,Socks,S,Blue,18.5,4418,143,SUP643,true
+SCK5012-S-GRN,Wandersocken Merinowolle,Outdoor,Socks,S,Green,18.5,2232,92,SUP363,false
+SCK5012-M-BLK,Wandersocken Merinowolle,Outdoor,Socks,M,Black,18.5,3947,125,SUP864,true
+SCK5012-M-WHT,Wandersocken Merinowolle,Outdoor,Socks,M,White,18.5,943,169,SUP177,true
+SCK5012-M-GRY,Wandersocken Merinowolle,Outdoor,Socks,M,Grey,18.5,1848,151,SUP966,true
+SCK5012-M-NVY,Wandersocken Merinowolle,Outdoor,Socks,M,Navy,18.5,2996,73,SUP909,true
+SCK5012-M-BEI,Wandersocken Merinowolle,Outdoor,Socks,M,Beige,18.5,2166,187,SUP226,true
+SCK5012-M-RED,Wandersocken Merinowolle,Outdoor,Socks,M,Red,18.5,2147,199,SUP490,true
+SCK5012-M-BLU,Wandersocken Merinowolle,Outdoor,Socks,M,Blue,18.5,3043,77,SUP791,true
+SCK5012-M-GRN,Wandersocken Merinowolle,Outdoor,Socks,M,Green,18.5,205,193,SUP435,false
+SCK5012-L-BLK,Wandersocken Merinowolle,Outdoor,Socks,L,Black,18.5,1813,66,SUP750,true
+SCK5012-L-WHT,Wandersocken Merinowolle,Outdoor,Socks,L,White,18.5,2475,154,SUP219,true
+SCK5012-L-GRY,Wandersocken Merinowolle,Outdoor,Socks,L,Grey,18.5,304,127,SUP604,true
+SCK5012-L-NVY,Wandersocken Merinowolle,Outdoor,Socks,L,Navy,18.5,1923,187,SUP238,true
+SCK5012-L-BEI,Wandersocken Merinowolle,Outdoor,Socks,L,Beige,18.5,3039,188,SUP529,true
+SCK5012-L-RED,Wandersocken Merinowolle,Outdoor,Socks,L,Red,18.5,1265,156,SUP770,true
+SCK5012-L-BLU,Wandersocken Merinowolle,Outdoor,Socks,L,Blue,18.5,4008,154,SUP386,true
+SCK5012-L-GRN,Wandersocken Merinowolle,Outdoor,Socks,L,Green,18.5,3035,105,SUP554,true
+SCK5012-XL-BLK,Wandersocken Merinowolle,Outdoor,Socks,XL,Black,18.5,1934,142,SUP201,false
+SCK5012-XL-WHT,Wandersocken Merinowolle,Outdoor,Socks,XL,White,18.5,3009,189,SUP760,true
+SCK5012-XL-GRY,Wandersocken Merinowolle,Outdoor,Socks,XL,Grey,18.5,3261,120,SUP294,false
+SCK5012-XL-NVY,Wandersocken Merinowolle,Outdoor,Socks,XL,Navy,18.5,3725,73,SUP778,true
+SCK5012-XL-BEI,Wandersocken Merinowolle,Outdoor,Socks,XL,Beige,18.5,4891,55,SUP151,true
+SCK5012-XL-RED,Wandersocken Merinowolle,Outdoor,Socks,XL,Red,18.5,1995,82,SUP905,true
+SCK5012-XL-BLU,Wandersocken Merinowolle,Outdoor,Socks,XL,Blue,18.5,562,191,SUP312,true
+SCK5012-XL-GRN,Wandersocken Merinowolle,Outdoor,Socks,XL,Green,18.5,1908,134,SUP892,true
+SCK6654-XS-BLK,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Black,11.9,4882,50,SUP383,true
+SCK6654-XS-WHT,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,White,11.9,1185,83,SUP653,true
+SCK6654-XS-GRY,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Grey,11.9,1429,78,SUP776,true
+SCK6654-XS-NVY,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Navy,11.9,1079,53,SUP466,true
+SCK6654-XS-BEI,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Beige,11.9,1949,200,SUP431,true
+SCK6654-XS-RED,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Red,11.9,2173,63,SUP229,true
+SCK6654-XS-BLU,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Blue,11.9,4309,79,SUP863,true
+SCK6654-XS-GRN,Kindersocken Bunt 5er-Pack,Kinder,Socks,XS,Green,11.9,3672,142,SUP625,true
+SCK6654-S-BLK,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Black,11.9,3702,178,SUP326,false
+SCK6654-S-WHT,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,White,11.9,355,183,SUP408,true
+SCK6654-S-GRY,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Grey,11.9,255,65,SUP590,true
+SCK6654-S-NVY,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Navy,11.9,3492,77,SUP602,true
+SCK6654-S-BEI,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Beige,11.9,3633,68,SUP182,true
+SCK6654-S-RED,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Red,11.9,1215,66,SUP229,true
+SCK6654-S-BLU,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Blue,11.9,4795,190,SUP829,true
+SCK6654-S-GRN,Kindersocken Bunt 5er-Pack,Kinder,Socks,S,Green,11.9,4893,185,SUP401,true
+SCK6654-M-BLK,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Black,11.9,4959,160,SUP201,true
+SCK6654-M-WHT,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,White,11.9,937,191,SUP838,true
+SCK6654-M-GRY,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Grey,11.9,3523,165,SUP333,true
+SCK6654-M-NVY,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Navy,11.9,3715,152,SUP525,true
+SCK6654-M-BEI,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Beige,11.9,2560,159,SUP420,true
+SCK6654-M-RED,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Red,11.9,3066,89,SUP803,false
+SCK6654-M-BLU,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Blue,11.9,549,73,SUP951,true
+SCK6654-M-GRN,Kindersocken Bunt 5er-Pack,Kinder,Socks,M,Green,11.9,3537,74,SUP862,true
+SCK6654-L-BLK,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Black,11.9,1065,192,SUP161,true
+SCK6654-L-WHT,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,White,11.9,4600,193,SUP437,true
+SCK6654-L-GRY,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Grey,11.9,3365,140,SUP994,true
+SCK6654-L-NVY,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Navy,11.9,3464,63,SUP394,true
+SCK6654-L-BEI,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Beige,11.9,2880,76,SUP691,true
+SCK6654-L-RED,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Red,11.9,1267,173,SUP329,true
+SCK6654-L-BLU,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Blue,11.9,2868,192,SUP476,true
+SCK6654-L-GRN,Kindersocken Bunt 5er-Pack,Kinder,Socks,L,Green,11.9,2282,196,SUP331,true
+SCK6654-XL-BLK,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Black,11.9,4595,192,SUP126,true
+SCK6654-XL-WHT,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,White,11.9,2190,57,SUP284,true
+SCK6654-XL-GRY,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Grey,11.9,2531,136,SUP459,true
+SCK6654-XL-NVY,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Navy,11.9,1173,194,SUP773,true
+SCK6654-XL-BEI,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Beige,11.9,1162,57,SUP193,true
+SCK6654-XL-RED,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Red,11.9,1762,146,SUP529,true
+SCK6654-XL-BLU,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Blue,11.9,1289,144,SUP419,true
+SCK6654-XL-GRN,Kindersocken Bunt 5er-Pack,Kinder,Socks,XL,Green,11.9,4649,71,SUP153,true
+CHS7711-XS-BLK,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Black,7.5,407,70,SUP378,true
+CHS7711-XS-WHT,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,White,7.5,3473,174,SUP721,true
+CHS7711-XS-GRY,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Grey,7.5,2237,105,SUP873,true
+CHS7711-XS-NVY,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Navy,7.5,2827,160,SUP213,true
+CHS7711-XS-BEI,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Beige,7.5,4858,174,SUP639,true
+CHS7711-XS-RED,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Red,7.5,372,106,SUP504,false
+CHS7711-XS-BLU,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Blue,7.5,448,51,SUP309,true
+CHS7711-XS-GRN,Sneaker-Socken Invisible,Sneaker,Chaussette,XS,Green,7.5,1730,85,SUP882,true
+CHS7711-S-BLK,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Black,7.5,2687,80,SUP107,true
+CHS7711-S-WHT,Sneaker-Socken Invisible,Sneaker,Chaussette,S,White,7.5,3527,94,SUP232,true
+CHS7711-S-GRY,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Grey,7.5,1885,178,SUP672,true
+CHS7711-S-NVY,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Navy,7.5,2901,68,SUP506,true
+CHS7711-S-BEI,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Beige,7.5,346,161,SUP119,true
+CHS7711-S-RED,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Red,7.5,637,130,SUP689,true
+CHS7711-S-BLU,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Blue,7.5,3313,156,SUP396,true
+CHS7711-S-GRN,Sneaker-Socken Invisible,Sneaker,Chaussette,S,Green,7.5,170,133,SUP275,true
+CHS7711-M-BLK,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Black,7.5,3769,142,SUP190,true
+CHS7711-M-WHT,Sneaker-Socken Invisible,Sneaker,Chaussette,M,White,7.5,867,112,SUP546,true
+CHS7711-M-GRY,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Grey,7.5,4292,70,SUP505,true
+CHS7711-M-NVY,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Navy,7.5,2781,106,SUP441,true
+CHS7711-M-BEI,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Beige,7.5,625,180,SUP748,true
+CHS7711-M-RED,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Red,7.5,4177,99,SUP894,true
+CHS7711-M-BLU,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Blue,7.5,1209,110,SUP205,true
+CHS7711-M-GRN,Sneaker-Socken Invisible,Sneaker,Chaussette,M,Green,7.5,1616,94,SUP716,true
+CHS7711-L-BLK,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Black,7.5,617,95,SUP891,true
+CHS7711-L-WHT,Sneaker-Socken Invisible,Sneaker,Chaussette,L,White,7.5,3800,194,SUP878,true
+CHS7711-L-GRY,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Grey,7.5,4624,132,SUP984,false
+CHS7711-L-NVY,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Navy,7.5,2589,88,SUP550,true
+CHS7711-L-BEI,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Beige,7.5,3622,127,SUP915,true
+CHS7711-L-RED,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Red,7.5,460,140,SUP619,true
+CHS7711-L-BLU,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Blue,7.5,3782,165,SUP138,true
+CHS7711-L-GRN,Sneaker-Socken Invisible,Sneaker,Chaussette,L,Green,7.5,2351,69,SUP760,true
+CHS7711-XL-BLK,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Black,7.5,739,179,SUP493,true
+CHS7711-XL-WHT,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,White,7.5,4540,60,SUP560,false
+CHS7711-XL-GRY,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Grey,7.5,4683,98,SUP429,true
+CHS7711-XL-NVY,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Navy,7.5,4107,88,SUP163,true
+CHS7711-XL-BEI,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Beige,7.5,2813,71,SUP616,true
+CHS7711-XL-RED,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Red,7.5,320,113,SUP824,true
+CHS7711-XL-BLU,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Blue,7.5,3599,184,SUP635,true
+CHS7711-XL-GRN,Sneaker-Socken Invisible,Sneaker,Chaussette,XL,Green,7.5,2981,145,SUP389,true
+CHS7834-XS-BLK,Chaussettes Homme Lin,Herren,Chaussette,XS,Black,13.9,2771,63,SUP908,true
+CHS7834-XS-WHT,Chaussettes Homme Lin,Herren,Chaussette,XS,White,13.9,2741,66,SUP437,true
+CHS7834-XS-GRY,Chaussettes Homme Lin,Herren,Chaussette,XS,Grey,13.9,3166,122,SUP358,true
+CHS7834-XS-NVY,Chaussettes Homme Lin,Herren,Chaussette,XS,Navy,13.9,4937,88,SUP441,true
+CHS7834-XS-BEI,Chaussettes Homme Lin,Herren,Chaussette,XS,Beige,13.9,1158,139,SUP417,false
+CHS7834-XS-RED,Chaussettes Homme Lin,Herren,Chaussette,XS,Red,13.9,3210,83,SUP709,true
+CHS7834-XS-BLU,Chaussettes Homme Lin,Herren,Chaussette,XS,Blue,13.9,694,129,SUP672,true
+CHS7834-XS-GRN,Chaussettes Homme Lin,Herren,Chaussette,XS,Green,13.9,2690,82,SUP786,true
+CHS7834-S-BLK,Chaussettes Homme Lin,Herren,Chaussette,S,Black,13.9,4312,73,SUP761,true
+CHS7834-S-WHT,Chaussettes Homme Lin,Herren,Chaussette,S,White,13.9,4165,142,SUP118,true
+CHS7834-S-GRY,Chaussettes Homme Lin,Herren,Chaussette,S,Grey,13.9,1476,104,SUP449,false
+CHS7834-S-NVY,Chaussettes Homme Lin,Herren,Chaussette,S,Navy,13.9,3983,99,SUP331,false
+CHS7834-S-BEI,Chaussettes Homme Lin,Herren,Chaussette,S,Beige,13.9,1269,69,SUP402,true
+CHS7834-S-RED,Chaussettes Homme Lin,Herren,Chaussette,S,Red,13.9,828,179,SUP889,true
+CHS7834-S-BLU,Chaussettes Homme Lin,Herren,Chaussette,S,Blue,13.9,4313,59,SUP777,true
+CHS7834-S-GRN,Chaussettes Homme Lin,Herren,Chaussette,S,Green,13.9,1073,146,SUP257,true
+CHS7834-M-BLK,Chaussettes Homme Lin,Herren,Chaussette,M,Black,13.9,1356,162,SUP144,true
+CHS7834-M-WHT,Chaussettes Homme Lin,Herren,Chaussette,M,White,13.9,1945,163,SUP725,true
+CHS7834-M-GRY,Chaussettes Homme Lin,Herren,Chaussette,M,Grey,13.9,3677,109,SUP646,true
+CHS7834-M-NVY,Chaussettes Homme Lin,Herren,Chaussette,M,Navy,13.9,3842,99,SUP476,true
+CHS7834-M-BEI,Chaussettes Homme Lin,Herren,Chaussette,M,Beige,13.9,4672,162,SUP572,true
+CHS7834-M-RED,Chaussettes Homme Lin,Herren,Chaussette,M,Red,13.9,3128,178,SUP640,true
+CHS7834-M-BLU,Chaussettes Homme Lin,Herren,Chaussette,M,Blue,13.9,1327,101,SUP920,true
+CHS7834-M-GRN,Chaussettes Homme Lin,Herren,Chaussette,M,Green,13.9,2048,63,SUP756,true
+CHS7834-L-BLK,Chaussettes Homme Lin,Herren,Chaussette,L,Black,13.9,3040,191,SUP205,true
+CHS7834-L-WHT,Chaussettes Homme Lin,Herren,Chaussette,L,White,13.9,4226,81,SUP391,true
+CHS7834-L-GRY,Chaussettes Homme Lin,Herren,Chaussette,L,Grey,13.9,1313,119,SUP560,false
+CHS7834-L-NVY,Chaussettes Homme Lin,Herren,Chaussette,L,Navy,13.9,1207,161,SUP193,false
+CHS7834-L-BEI,Chaussettes Homme Lin,Herren,Chaussette,L,Beige,13.9,1818,165,SUP457,false
+CHS7834-L-RED,Chaussettes Homme Lin,Herren,Chaussette,L,Red,13.9,3398,63,SUP505,true
+CHS7834-L-BLU,Chaussettes Homme Lin,Herren,Chaussette,L,Blue,13.9,1931,148,SUP183,true
+CHS7834-L-GRN,Chaussettes Homme Lin,Herren,Chaussette,L,Green,13.9,230,131,SUP201,true
+CHS7834-XL-BLK,Chaussettes Homme Lin,Herren,Chaussette,XL,Black,13.9,2746,87,SUP240,true
+CHS7834-XL-WHT,Chaussettes Homme Lin,Herren,Chaussette,XL,White,13.9,3870,85,SUP877,true
+CHS7834-XL-GRY,Chaussettes Homme Lin,Herren,Chaussette,XL,Grey,13.9,3674,51,SUP181,true
+CHS7834-XL-NVY,Chaussettes Homme Lin,Herren,Chaussette,XL,Navy,13.9,1766,88,SUP661,false
+CHS7834-XL-BEI,Chaussettes Homme Lin,Herren,Chaussette,XL,Beige,13.9,4987,185,SUP533,true
+CHS7834-XL-RED,Chaussettes Homme Lin,Herren,Chaussette,XL,Red,13.9,2360,110,SUP408,true
+CHS7834-XL-BLU,Chaussettes Homme Lin,Herren,Chaussette,XL,Blue,13.9,1953,157,SUP754,true
+CHS7834-XL-GRN,Chaussettes Homme Lin,Herren,Chaussette,XL,Green,13.9,3744,66,SUP213,true
+SCK8840-XS-BLK,Thermosocken Winter,Winter,Socks,XS,Black,15.9,4094,187,SUP116,true
+SCK8840-XS-WHT,Thermosocken Winter,Winter,Socks,XS,White,15.9,4710,111,SUP835,true
+SCK8840-XS-GRY,Thermosocken Winter,Winter,Socks,XS,Grey,15.9,3516,50,SUP729,true
+SCK8840-XS-NVY,Thermosocken Winter,Winter,Socks,XS,Navy,15.9,4674,156,SUP291,true
+SCK8840-XS-BEI,Thermosocken Winter,Winter,Socks,XS,Beige,15.9,701,184,SUP469,true
+SCK8840-XS-RED,Thermosocken Winter,Winter,Socks,XS,Red,15.9,4309,189,SUP619,true
+SCK8840-XS-BLU,Thermosocken Winter,Winter,Socks,XS,Blue,15.9,4158,191,SUP120,true
+SCK8840-XS-GRN,Thermosocken Winter,Winter,Socks,XS,Green,15.9,3851,61,SUP750,true
+SCK8840-S-BLK,Thermosocken Winter,Winter,Socks,S,Black,15.9,3058,114,SUP865,true
+SCK8840-S-WHT,Thermosocken Winter,Winter,Socks,S,White,15.9,553,138,SUP346,true
+SCK8840-S-GRY,Thermosocken Winter,Winter,Socks,S,Grey,15.9,849,198,SUP852,true
+SCK8840-S-NVY,Thermosocken Winter,Winter,Socks,S,Navy,15.9,1092,61,SUP460,true
+SCK8840-S-BEI,Thermosocken Winter,Winter,Socks,S,Beige,15.9,1434,168,SUP812,true
+SCK8840-S-RED,Thermosocken Winter,Winter,Socks,S,Red,15.9,1493,84,SUP164,true
+SCK8840-S-BLU,Thermosocken Winter,Winter,Socks,S,Blue,15.9,3749,59,SUP400,true
+SCK8840-S-GRN,Thermosocken Winter,Winter,Socks,S,Green,15.9,1634,60,SUP423,false
+SCK8840-M-BLK,Thermosocken Winter,Winter,Socks,M,Black,15.9,4222,151,SUP934,true
+SCK8840-M-WHT,Thermosocken Winter,Winter,Socks,M,White,15.9,2075,59,SUP871,true
+SCK8840-M-GRY,Thermosocken Winter,Winter,Socks,M,Grey,15.9,2343,141,SUP982,true
+SCK8840-M-NVY,Thermosocken Winter,Winter,Socks,M,Navy,15.9,2719,119,SUP227,true
+SCK8840-M-BEI,Thermosocken Winter,Winter,Socks,M,Beige,15.9,3579,152,SUP861,true
+SCK8840-M-RED,Thermosocken Winter,Winter,Socks,M,Red,15.9,3167,136,SUP291,true
+SCK8840-M-BLU,Thermosocken Winter,Winter,Socks,M,Blue,15.9,4075,144,SUP916,true
+SCK8840-M-GRN,Thermosocken Winter,Winter,Socks,M,Green,15.9,676,158,SUP180,true
+SCK8840-L-BLK,Thermosocken Winter,Winter,Socks,L,Black,15.9,1478,189,SUP400,true
+SCK8840-L-WHT,Thermosocken Winter,Winter,Socks,L,White,15.9,655,133,SUP776,true
+SCK8840-L-GRY,Thermosocken Winter,Winter,Socks,L,Grey,15.9,3652,159,SUP270,true
+SCK8840-L-NVY,Thermosocken Winter,Winter,Socks,L,Navy,15.9,2879,164,SUP143,true
+SCK8840-L-BEI,Thermosocken Winter,Winter,Socks,L,Beige,15.9,2888,161,SUP381,true
+SCK8840-L-RED,Thermosocken Winter,Winter,Socks,L,Red,15.9,469,69,SUP787,true
+SCK8840-L-BLU,Thermosocken Winter,Winter,Socks,L,Blue,15.9,2976,181,SUP920,true
+SCK8840-L-GRN,Thermosocken Winter,Winter,Socks,L,Green,15.9,1310,57,SUP246,true
+SCK8840-XL-BLK,Thermosocken Winter,Winter,Socks,XL,Black,15.9,3589,58,SUP229,true
+SCK8840-XL-WHT,Thermosocken Winter,Winter,Socks,XL,White,15.9,3000,142,SUP492,false
+SCK8840-XL-GRY,Thermosocken Winter,Winter,Socks,XL,Grey,15.9,265,89,SUP795,true
+SCK8840-XL-NVY,Thermosocken Winter,Winter,Socks,XL,Navy,15.9,3038,145,SUP554,true
+SCK8840-XL-BEI,Thermosocken Winter,Winter,Socks,XL,Beige,15.9,4701,85,SUP642,true
+SCK8840-XL-RED,Thermosocken Winter,Winter,Socks,XL,Red,15.9,2575,121,SUP355,false
+SCK8840-XL-BLU,Thermosocken Winter,Winter,Socks,XL,Blue,15.9,212,97,SUP611,true
+SCK8840-XL-GRN,Thermosocken Winter,Winter,Socks,XL,Green,15.9,4601,80,SUP368,true
+SCK9087-XS-BLK,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Black,16.5,3655,104,SUP726,true
+SCK9087-XS-WHT,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,White,16.5,4023,101,SUP225,true
+SCK9087-XS-GRY,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Grey,16.5,606,165,SUP276,true
+SCK9087-XS-NVY,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Navy,16.5,3646,72,SUP929,true
+SCK9087-XS-BEI,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Beige,16.5,2618,138,SUP826,true
+SCK9087-XS-RED,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Red,16.5,4441,124,SUP407,true
+SCK9087-XS-BLU,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Blue,16.5,1426,142,SUP620,true
+SCK9087-XS-GRN,Bambussocken Allergikerfreundlich,Allergie,Socks,XS,Green,16.5,1646,85,SUP342,true
+SCK9087-S-BLK,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Black,16.5,215,142,SUP667,true
+SCK9087-S-WHT,Bambussocken Allergikerfreundlich,Allergie,Socks,S,White,16.5,3828,191,SUP232,true
+SCK9087-S-GRY,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Grey,16.5,706,66,SUP416,true
+SCK9087-S-NVY,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Navy,16.5,3921,184,SUP520,true
+SCK9087-S-BEI,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Beige,16.5,4709,68,SUP228,false
+SCK9087-S-RED,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Red,16.5,607,165,SUP577,true
+SCK9087-S-BLU,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Blue,16.5,2822,82,SUP999,true
+SCK9087-S-GRN,Bambussocken Allergikerfreundlich,Allergie,Socks,S,Green,16.5,4516,200,SUP286,true
+SCK9087-M-BLK,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Black,16.5,1057,160,SUP614,false
+SCK9087-M-WHT,Bambussocken Allergikerfreundlich,Allergie,Socks,M,White,16.5,453,81,SUP630,true
+SCK9087-M-GRY,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Grey,16.5,1348,91,SUP430,false
+SCK9087-M-NVY,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Navy,16.5,1847,138,SUP631,true
+SCK9087-M-BEI,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Beige,16.5,646,114,SUP301,true
+SCK9087-M-RED,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Red,16.5,4512,120,SUP228,true
+SCK9087-M-BLU,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Blue,16.5,4370,73,SUP614,true
+SCK9087-M-GRN,Bambussocken Allergikerfreundlich,Allergie,Socks,M,Green,16.5,4848,198,SUP257,true
+SCK9087-L-BLK,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Black,16.5,4957,136,SUP962,false
+SCK9087-L-WHT,Bambussocken Allergikerfreundlich,Allergie,Socks,L,White,16.5,337,57,SUP183,true
+SCK9087-L-GRY,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Grey,16.5,4724,117,SUP766,true
+SCK9087-L-NVY,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Navy,16.5,4686,156,SUP732,true
+SCK9087-L-BEI,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Beige,16.5,4079,189,SUP396,true
+SCK9087-L-RED,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Red,16.5,2474,173,SUP350,true
+SCK9087-L-BLU,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Blue,16.5,3326,126,SUP564,true
+SCK9087-L-GRN,Bambussocken Allergikerfreundlich,Allergie,Socks,L,Green,16.5,490,90,SUP550,true
+SCK9087-XL-BLK,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Black,16.5,3804,102,SUP448,true
+SCK9087-XL-WHT,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,White,16.5,2560,131,SUP851,false
+SCK9087-XL-GRY,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Grey,16.5,2829,152,SUP233,true
+SCK9087-XL-NVY,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Navy,16.5,4218,193,SUP208,true
+SCK9087-XL-BEI,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Beige,16.5,3821,81,SUP373,true
+SCK9087-XL-RED,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Red,16.5,1154,74,SUP151,true
+SCK9087-XL-BLU,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Blue,16.5,3146,157,SUP354,false
+SCK9087-XL-GRN,Bambussocken Allergikerfreundlich,Allergie,Socks,XL,Green,16.5,1308,133,SUP691,true
+COL1200-XS-BLK,Kniestrümpfe Elegance,Damen,Collant,XS,Black,14.0,1555,90,SUP610,false
+COL1200-XS-WHT,Kniestrümpfe Elegance,Damen,Collant,XS,White,14.0,3824,177,SUP415,true
+COL1200-XS-GRY,Kniestrümpfe Elegance,Damen,Collant,XS,Grey,14.0,737,150,SUP617,true
+COL1200-XS-NVY,Kniestrümpfe Elegance,Damen,Collant,XS,Navy,14.0,1972,105,SUP697,true
+COL1200-XS-BEI,Kniestrümpfe Elegance,Damen,Collant,XS,Beige,14.0,414,122,SUP606,true
+COL1200-XS-RED,Kniestrümpfe Elegance,Damen,Collant,XS,Red,14.0,3855,123,SUP649,true
+COL1200-XS-BLU,Kniestrümpfe Elegance,Damen,Collant,XS,Blue,14.0,880,160,SUP237,true
+COL1200-XS-GRN,Kniestrümpfe Elegance,Damen,Collant,XS,Green,14.0,2996,153,SUP474,true
+COL1200-S-BLK,Kniestrümpfe Elegance,Damen,Collant,S,Black,14.0,419,195,SUP675,true
+COL1200-S-WHT,Kniestrümpfe Elegance,Damen,Collant,S,White,14.0,4532,123,SUP175,true
+COL1200-S-GRY,Kniestrümpfe Elegance,Damen,Collant,S,Grey,14.0,3689,190,SUP386,true
+COL1200-S-NVY,Kniestrümpfe Elegance,Damen,Collant,S,Navy,14.0,973,82,SUP199,true
+COL1200-S-BEI,Kniestrümpfe Elegance,Damen,Collant,S,Beige,14.0,2777,192,SUP474,true
+COL1200-S-RED,Kniestrümpfe Elegance,Damen,Collant,S,Red,14.0,1630,180,SUP511,true
+COL1200-S-BLU,Kniestrümpfe Elegance,Damen,Collant,S,Blue,14.0,371,59,SUP240,true
+COL1200-S-GRN,Kniestrümpfe Elegance,Damen,Collant,S,Green,14.0,3880,182,SUP567,true
+COL1200-M-BLK,Kniestrümpfe Elegance,Damen,Collant,M,Black,14.0,4223,85,SUP435,false
+COL1200-M-WHT,Kniestrümpfe Elegance,Damen,Collant,M,White,14.0,2609,91,SUP502,false
+COL1200-M-GRY,Kniestrümpfe Elegance,Damen,Collant,M,Grey,14.0,2451,136,SUP619,true
+COL1200-M-NVY,Kniestrümpfe Elegance,Damen,Collant,M,Navy,14.0,4360,175,SUP825,true
+COL1200-M-BEI,Kniestrümpfe Elegance,Damen,Collant,M,Beige,14.0,3890,54,SUP477,true
+COL1200-M-RED,Kniestrümpfe Elegance,Damen,Collant,M,Red,14.0,897,156,SUP697,true
+COL1200-M-BLU,Kniestrümpfe Elegance,Damen,Collant,M,Blue,14.0,218,171,SUP371,false
+COL1200-M-GRN,Kniestrümpfe Elegance,Damen,Collant,M,Green,14.0,4738,197,SUP333,true
+COL1200-L-BLK,Kniestrümpfe Elegance,Damen,Collant,L,Black,14.0,4780,172,SUP274,true
+COL1200-L-WHT,Kniestrümpfe Elegance,Damen,Collant,L,White,14.0,3114,87,SUP941,true
+COL1200-L-GRY,Kniestrümpfe Elegance,Damen,Collant,L,Grey,14.0,258,196,SUP817,true
+COL1200-L-NVY,Kniestrümpfe Elegance,Damen,Collant,L,Navy,14.0,155,162,SUP421,true
+COL1200-L-BEI,Kniestrümpfe Elegance,Damen,Collant,L,Beige,14.0,3382,102,SUP520,true
+COL1200-L-RED,Kniestrümpfe Elegance,Damen,Collant,L,Red,14.0,3863,65,SUP822,true
+COL1200-L-BLU,Kniestrümpfe Elegance,Damen,Collant,L,Blue,14.0,1698,193,SUP432,false
+COL1200-L-GRN,Kniestrümpfe Elegance,Damen,Collant,L,Green,14.0,3918,184,SUP485,true
+COL1200-XL-BLK,Kniestrümpfe Elegance,Damen,Collant,XL,Black,14.0,1418,167,SUP645,true
+COL1200-XL-WHT,Kniestrümpfe Elegance,Damen,Collant,XL,White,14.0,2902,117,SUP724,true
+COL1200-XL-GRY,Kniestrümpfe Elegance,Damen,Collant,XL,Grey,14.0,2019,121,SUP671,true
+COL1200-XL-NVY,Kniestrümpfe Elegance,Damen,Collant,XL,Navy,14.0,2438,123,SUP821,true
+COL1200-XL-BEI,Kniestrümpfe Elegance,Damen,Collant,XL,Beige,14.0,4005,131,SUP591,true
+COL1200-XL-RED,Kniestrümpfe Elegance,Damen,Collant,XL,Red,14.0,2240,123,SUP224,true
+COL1200-XL-BLU,Kniestrümpfe Elegance,Damen,Collant,XL,Blue,14.0,4449,147,SUP504,true
+COL1200-XL-GRN,Kniestrümpfe Elegance,Damen,Collant,XL,Green,14.0,1199,124,SUP143,true
+SCK1350-XS-BLK,Laufsocken Marathon Pro,Sport,Socks,XS,Black,19.9,647,138,SUP552,true
+SCK1350-XS-WHT,Laufsocken Marathon Pro,Sport,Socks,XS,White,19.9,3924,104,SUP306,true
+SCK1350-XS-GRY,Laufsocken Marathon Pro,Sport,Socks,XS,Grey,19.9,2221,193,SUP812,true
+SCK1350-XS-NVY,Laufsocken Marathon Pro,Sport,Socks,XS,Navy,19.9,894,200,SUP345,true
+SCK1350-XS-BEI,Laufsocken Marathon Pro,Sport,Socks,XS,Beige,19.9,4350,107,SUP753,true
+SCK1350-XS-RED,Laufsocken Marathon Pro,Sport,Socks,XS,Red,19.9,820,155,SUP438,true
+SCK1350-XS-BLU,Laufsocken Marathon Pro,Sport,Socks,XS,Blue,19.9,823,85,SUP105,false
+SCK1350-XS-GRN,Laufsocken Marathon Pro,Sport,Socks,XS,Green,19.9,1293,154,SUP768,false
+SCK1350-S-BLK,Laufsocken Marathon Pro,Sport,Socks,S,Black,19.9,3896,172,SUP766,true
+SCK1350-S-WHT,Laufsocken Marathon Pro,Sport,Socks,S,White,19.9,2353,132,SUP392,true
+SCK1350-S-GRY,Laufsocken Marathon Pro,Sport,Socks,S,Grey,19.9,732,196,SUP337,true
+SCK1350-S-NVY,Laufsocken Marathon Pro,Sport,Socks,S,Navy,19.9,305,94,SUP527,true
+SCK1350-S-BEI,Laufsocken Marathon Pro,Sport,Socks,S,Beige,19.9,1440,59,SUP956,true
+SCK1350-S-RED,Laufsocken Marathon Pro,Sport,Socks,S,Red,19.9,4058,97,SUP866,false
+SCK1350-S-BLU,Laufsocken Marathon Pro,Sport,Socks,S,Blue,19.9,2371,59,SUP109,true
+SCK1350-S-GRN,Laufsocken Marathon Pro,Sport,Socks,S,Green,19.9,4937,77,SUP443,true
+SCK1350-M-BLK,Laufsocken Marathon Pro,Sport,Socks,M,Black,19.9,4450,184,SUP605,true
+SCK1350-M-WHT,Laufsocken Marathon Pro,Sport,Socks,M,White,19.9,1099,179,SUP579,true
+SCK1350-M-GRY,Laufsocken Marathon Pro,Sport,Socks,M,Grey,19.9,922,134,SUP266,true
+SCK1350-M-NVY,Laufsocken Marathon Pro,Sport,Socks,M,Navy,19.9,2107,97,SUP114,true
+SCK1350-M-BEI,Laufsocken Marathon Pro,Sport,Socks,M,Beige,19.9,2416,195,SUP790,true
+SCK1350-M-RED,Laufsocken Marathon Pro,Sport,Socks,M,Red,19.9,1437,153,SUP946,true
+SCK1350-M-BLU,Laufsocken Marathon Pro,Sport,Socks,M,Blue,19.9,2686,72,SUP510,true
+SCK1350-M-GRN,Laufsocken Marathon Pro,Sport,Socks,M,Green,19.9,1513,85,SUP588,true
+SCK1350-L-BLK,Laufsocken Marathon Pro,Sport,Socks,L,Black,19.9,2032,51,SUP367,true
+SCK1350-L-WHT,Laufsocken Marathon Pro,Sport,Socks,L,White,19.9,3659,118,SUP437,true
+SCK1350-L-GRY,Laufsocken Marathon Pro,Sport,Socks,L,Grey,19.9,4693,52,SUP367,true
+SCK1350-L-NVY,Laufsocken Marathon Pro,Sport,Socks,L,Navy,19.9,1935,65,SUP783,true
+SCK1350-L-BEI,Laufsocken Marathon Pro,Sport,Socks,L,Beige,19.9,2513,90,SUP515,true
+SCK1350-L-RED,Laufsocken Marathon Pro,Sport,Socks,L,Red,19.9,2547,80,SUP754,false
+SCK1350-L-BLU,Laufsocken Marathon Pro,Sport,Socks,L,Blue,19.9,2416,144,SUP729,true
+SCK1350-L-GRN,Laufsocken Marathon Pro,Sport,Socks,L,Green,19.9,1094,172,SUP256,true
+SCK1350-XL-BLK,Laufsocken Marathon Pro,Sport,Socks,XL,Black,19.9,4962,145,SUP525,true
+SCK1350-XL-WHT,Laufsocken Marathon Pro,Sport,Socks,XL,White,19.9,3857,187,SUP921,true
+SCK1350-XL-GRY,Laufsocken Marathon Pro,Sport,Socks,XL,Grey,19.9,1789,113,SUP796,true
+SCK1350-XL-NVY,Laufsocken Marathon Pro,Sport,Socks,XL,Navy,19.9,670,184,SUP557,true
+SCK1350-XL-BEI,Laufsocken Marathon Pro,Sport,Socks,XL,Beige,19.9,2963,69,SUP677,true
+SCK1350-XL-RED,Laufsocken Marathon Pro,Sport,Socks,XL,Red,19.9,4486,179,SUP307,true
+SCK1350-XL-BLU,Laufsocken Marathon Pro,Sport,Socks,XL,Blue,19.9,1227,92,SUP435,true
+SCK1350-XL-GRN,Laufsocken Marathon Pro,Sport,Socks,XL,Green,19.9,3619,79,SUP796,true
+SCK2100-XS-BLK,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Black,22.0,4777,175,SUP193,true
+SCK2100-XS-WHT,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,White,22.0,3649,64,SUP564,true
+SCK2100-XS-GRY,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Grey,22.0,3403,166,SUP677,true
+SCK2100-XS-NVY,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Navy,22.0,3787,128,SUP840,true
+SCK2100-XS-BEI,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Beige,22.0,2084,50,SUP863,true
+SCK2100-XS-RED,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Red,22.0,598,61,SUP533,true
+SCK2100-XS-BLU,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Blue,22.0,522,188,SUP161,false
+SCK2100-XS-GRN,Diabetikersocken Sensitiv,Gesundheit,Socks,XS,Green,22.0,565,170,SUP132,true
+SCK2100-S-BLK,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Black,22.0,1474,84,SUP884,true
+SCK2100-S-WHT,Diabetikersocken Sensitiv,Gesundheit,Socks,S,White,22.0,3443,145,SUP491,true
+SCK2100-S-GRY,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Grey,22.0,3092,146,SUP182,true
+SCK2100-S-NVY,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Navy,22.0,4417,84,SUP769,true
+SCK2100-S-BEI,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Beige,22.0,971,95,SUP650,true
+SCK2100-S-RED,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Red,22.0,1043,107,SUP954,true
+SCK2100-S-BLU,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Blue,22.0,186,126,SUP574,true
+SCK2100-S-GRN,Diabetikersocken Sensitiv,Gesundheit,Socks,S,Green,22.0,4460,158,SUP644,true
+SCK2100-M-BLK,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Black,22.0,1881,113,SUP571,true
+SCK2100-M-WHT,Diabetikersocken Sensitiv,Gesundheit,Socks,M,White,22.0,2258,98,SUP996,true
+SCK2100-M-GRY,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Grey,22.0,924,58,SUP928,true
+SCK2100-M-NVY,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Navy,22.0,128,111,SUP311,true
+SCK2100-M-BEI,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Beige,22.0,4865,58,SUP557,true
+SCK2100-M-RED,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Red,22.0,398,112,SUP858,true
+SCK2100-M-BLU,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Blue,22.0,3595,109,SUP652,true
+SCK2100-M-GRN,Diabetikersocken Sensitiv,Gesundheit,Socks,M,Green,22.0,462,85,SUP615,false
+SCK2100-L-BLK,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Black,22.0,1918,197,SUP426,true
+SCK2100-L-WHT,Diabetikersocken Sensitiv,Gesundheit,Socks,L,White,22.0,2626,110,SUP409,true
+SCK2100-L-GRY,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Grey,22.0,4270,106,SUP523,true
+SCK2100-L-NVY,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Navy,22.0,499,192,SUP705,true
+SCK2100-L-BEI,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Beige,22.0,1434,159,SUP669,true
+SCK2100-L-RED,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Red,22.0,2821,147,SUP904,true
+SCK2100-L-BLU,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Blue,22.0,3410,154,SUP252,true
+SCK2100-L-GRN,Diabetikersocken Sensitiv,Gesundheit,Socks,L,Green,22.0,1506,187,SUP584,true
+SCK2100-XL-BLK,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Black,22.0,1846,126,SUP978,true
+SCK2100-XL-WHT,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,White,22.0,3793,64,SUP675,true
+SCK2100-XL-GRY,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Grey,22.0,3412,192,SUP642,true
+SCK2100-XL-NVY,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Navy,22.0,1989,115,SUP308,true
+SCK2100-XL-BEI,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Beige,22.0,647,165,SUP967,true
+SCK2100-XL-RED,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Red,22.0,4387,98,SUP152,true
+SCK2100-XL-BLU,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Blue,22.0,4955,60,SUP994,true
+SCK2100-XL-GRN,Diabetikersocken Sensitiv,Gesundheit,Socks,XL,Green,22.0,4813,193,SUP322,true
+SCK2500-XS-BLK,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Black,13.5,2727,127,SUP115,true
+SCK2500-XS-WHT,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,White,13.5,1556,80,SUP864,false
+SCK2500-XS-GRY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Grey,13.5,3923,112,SUP812,true
+SCK2500-XS-NVY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Navy,13.5,1675,151,SUP345,true
+SCK2500-XS-BEI,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Beige,13.5,2318,147,SUP577,true
+SCK2500-XS-RED,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Red,13.5,2943,128,SUP367,true
+SCK2500-XS-BLU,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Blue,13.5,4073,169,SUP200,true
+SCK2500-XS-GRN,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XS,Green,13.5,3846,131,SUP308,true
+SCK2500-S-BLK,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Black,13.5,3390,61,SUP676,true
+SCK2500-S-WHT,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,White,13.5,1195,54,SUP367,true
+SCK2500-S-GRY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Grey,13.5,4784,198,SUP837,true
+SCK2500-S-NVY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Navy,13.5,1248,100,SUP437,true
+SCK2500-S-BEI,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Beige,13.5,4667,112,SUP611,true
+SCK2500-S-RED,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Red,13.5,2765,115,SUP881,true
+SCK2500-S-BLU,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Blue,13.5,4018,167,SUP272,true
+SCK2500-S-GRN,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,S,Green,13.5,2885,93,SUP243,true
+SCK2500-M-BLK,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Black,13.5,4000,97,SUP655,false
+SCK2500-M-WHT,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,White,13.5,481,184,SUP134,true
+SCK2500-M-GRY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Grey,13.5,608,62,SUP882,true
+SCK2500-M-NVY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Navy,13.5,1126,109,SUP169,true
+SCK2500-M-BEI,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Beige,13.5,74,105,SUP617,true
+SCK2500-M-RED,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Red,13.5,495,173,SUP775,true
+SCK2500-M-BLU,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Blue,13.5,54,186,SUP664,true
+SCK2500-M-GRN,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,M,Green,13.5,137,185,SUP839,true
+SCK2500-L-BLK,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Black,13.5,2348,54,SUP614,true
+SCK2500-L-WHT,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,White,13.5,3527,95,SUP209,false
+SCK2500-L-GRY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Grey,13.5,4295,88,SUP346,true
+SCK2500-L-NVY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Navy,13.5,4312,114,SUP934,true
+SCK2500-L-BEI,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Beige,13.5,3251,70,SUP482,false
+SCK2500-L-RED,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Red,13.5,3760,194,SUP349,false
+SCK2500-L-BLU,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Blue,13.5,1850,126,SUP800,true
+SCK2500-L-GRN,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,L,Green,13.5,660,58,SUP195,true
+SCK2500-XL-BLK,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Black,13.5,3089,191,SUP587,true
+SCK2500-XL-WHT,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,White,13.5,77,93,SUP184,true
+SCK2500-XL-GRY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Grey,13.5,3554,134,SUP679,false
+SCK2500-XL-NVY,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Navy,13.5,781,185,SUP143,true
+SCK2500-XL-BEI,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Beige,13.5,4643,171,SUP377,true
+SCK2500-XL-RED,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Red,13.5,609,121,SUP656,true
+SCK2500-XL-BLU,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Blue,13.5,269,95,SUP970,true
+SCK2500-XL-GRN,Arbeitssocken Robust 3er-Pack,Arbeit,Socks,XL,Green,13.5,1697,200,SUP247,true
+COL3001-XS-BLK,Seidensocken Luxury,Luxus,Collant,XS,Black,29.9,3262,69,SUP406,true
+COL3001-XS-WHT,Seidensocken Luxury,Luxus,Collant,XS,White,29.9,1969,195,SUP954,true
+COL3001-XS-GRY,Seidensocken Luxury,Luxus,Collant,XS,Grey,29.9,4428,134,SUP493,true
+COL3001-XS-NVY,Seidensocken Luxury,Luxus,Collant,XS,Navy,29.9,1146,70,SUP612,true
+COL3001-XS-BEI,Seidensocken Luxury,Luxus,Collant,XS,Beige,29.9,2833,63,SUP200,true
+COL3001-XS-RED,Seidensocken Luxury,Luxus,Collant,XS,Red,29.9,622,137,SUP719,true
+COL3001-XS-BLU,Seidensocken Luxury,Luxus,Collant,XS,Blue,29.9,4879,151,SUP892,true
+COL3001-XS-GRN,Seidensocken Luxury,Luxus,Collant,XS,Green,29.9,2239,165,SUP602,true
+COL3001-S-BLK,Seidensocken Luxury,Luxus,Collant,S,Black,29.9,4530,146,SUP542,true
+COL3001-S-WHT,Seidensocken Luxury,Luxus,Collant,S,White,29.9,4799,147,SUP187,true
+COL3001-S-GRY,Seidensocken Luxury,Luxus,Collant,S,Grey,29.9,2419,113,SUP830,true
+COL3001-S-NVY,Seidensocken Luxury,Luxus,Collant,S,Navy,29.9,2195,89,SUP489,true
+COL3001-S-BEI,Seidensocken Luxury,Luxus,Collant,S,Beige,29.9,1263,149,SUP424,true
+COL3001-S-RED,Seidensocken Luxury,Luxus,Collant,S,Red,29.9,749,51,SUP415,true
+COL3001-S-BLU,Seidensocken Luxury,Luxus,Collant,S,Blue,29.9,2209,76,SUP235,true
+COL3001-S-GRN,Seidensocken Luxury,Luxus,Collant,S,Green,29.9,3530,164,SUP670,true
+COL3001-M-BLK,Seidensocken Luxury,Luxus,Collant,M,Black,29.9,3342,76,SUP126,true
+COL3001-M-WHT,Seidensocken Luxury,Luxus,Collant,M,White,29.9,4540,73,SUP711,true
+COL3001-M-GRY,Seidensocken Luxury,Luxus,Collant,M,Grey,29.9,2657,148,SUP112,true
+COL3001-M-NVY,Seidensocken Luxury,Luxus,Collant,M,Navy,29.9,3176,71,SUP842,false
+COL3001-M-BEI,Seidensocken Luxury,Luxus,Collant,M,Beige,29.9,1988,196,SUP633,true
+COL3001-M-RED,Seidensocken Luxury,Luxus,Collant,M,Red,29.9,3118,93,SUP242,true
+COL3001-M-BLU,Seidensocken Luxury,Luxus,Collant,M,Blue,29.9,2198,176,SUP249,true
+COL3001-M-GRN,Seidensocken Luxury,Luxus,Collant,M,Green,29.9,3560,120,SUP531,true
+COL3001-L-BLK,Seidensocken Luxury,Luxus,Collant,L,Black,29.9,630,142,SUP357,false
+COL3001-L-WHT,Seidensocken Luxury,Luxus,Collant,L,White,29.9,4061,100,SUP568,true
+COL3001-L-GRY,Seidensocken Luxury,Luxus,Collant,L,Grey,29.9,2495,51,SUP505,true
+COL3001-L-NVY,Seidensocken Luxury,Luxus,Collant,L,Navy,29.9,3112,134,SUP550,true
+COL3001-L-BEI,Seidensocken Luxury,Luxus,Collant,L,Beige,29.9,4869,84,SUP407,true
+COL3001-L-RED,Seidensocken Luxury,Luxus,Collant,L,Red,29.9,1645,172,SUP421,true
+COL3001-L-BLU,Seidensocken Luxury,Luxus,Collant,L,Blue,29.9,3262,131,SUP398,true
+COL3001-L-GRN,Seidensocken Luxury,Luxus,Collant,L,Green,29.9,4022,197,SUP900,true
+COL3001-XL-BLK,Seidensocken Luxury,Luxus,Collant,XL,Black,29.9,3080,121,SUP936,true
+COL3001-XL-WHT,Seidensocken Luxury,Luxus,Collant,XL,White,29.9,2990,79,SUP677,true
+COL3001-XL-GRY,Seidensocken Luxury,Luxus,Collant,XL,Grey,29.9,4469,96,SUP798,true
+COL3001-XL-NVY,Seidensocken Luxury,Luxus,Collant,XL,Navy,29.9,220,168,SUP825,true
+COL3001-XL-BEI,Seidensocken Luxury,Luxus,Collant,XL,Beige,29.9,2386,67,SUP938,true
+COL3001-XL-RED,Seidensocken Luxury,Luxus,Collant,XL,Red,29.9,3351,177,SUP242,true
+COL3001-XL-BLU,Seidensocken Luxury,Luxus,Collant,XL,Blue,29.9,1982,114,SUP774,true
+COL3001-XL-GRN,Seidensocken Luxury,Luxus,Collant,XL,Green,29.9,3466,146,SUP175,true
+SCK3102-XS-BLK,Wollsocken Nordisch,Winter,Socks,XS,Black,17.5,4898,172,SUP696,true
+SCK3102-XS-WHT,Wollsocken Nordisch,Winter,Socks,XS,White,17.5,4150,157,SUP656,true
+SCK3102-XS-GRY,Wollsocken Nordisch,Winter,Socks,XS,Grey,17.5,2945,187,SUP708,true
+SCK3102-XS-NVY,Wollsocken Nordisch,Winter,Socks,XS,Navy,17.5,696,77,SUP887,true
+SCK3102-XS-BEI,Wollsocken Nordisch,Winter,Socks,XS,Beige,17.5,2908,92,SUP762,true
+SCK3102-XS-RED,Wollsocken Nordisch,Winter,Socks,XS,Red,17.5,4613,152,SUP870,true
+SCK3102-XS-BLU,Wollsocken Nordisch,Winter,Socks,XS,Blue,17.5,3526,77,SUP110,true
+SCK3102-XS-GRN,Wollsocken Nordisch,Winter,Socks,XS,Green,17.5,1818,180,SUP864,true
+SCK3102-S-BLK,Wollsocken Nordisch,Winter,Socks,S,Black,17.5,4755,197,SUP326,true
+SCK3102-S-WHT,Wollsocken Nordisch,Winter,Socks,S,White,17.5,3204,168,SUP890,true
+SCK3102-S-GRY,Wollsocken Nordisch,Winter,Socks,S,Grey,17.5,4099,88,SUP453,false
+SCK3102-S-NVY,Wollsocken Nordisch,Winter,Socks,S,Navy,17.5,3954,76,SUP402,true
+SCK3102-S-BEI,Wollsocken Nordisch,Winter,Socks,S,Beige,17.5,703,79,SUP951,false
+SCK3102-S-RED,Wollsocken Nordisch,Winter,Socks,S,Red,17.5,1160,139,SUP419,true
+SCK3102-S-BLU,Wollsocken Nordisch,Winter,Socks,S,Blue,17.5,1694,183,SUP594,true
+SCK3102-S-GRN,Wollsocken Nordisch,Winter,Socks,S,Green,17.5,799,162,SUP839,true
+SCK3102-M-BLK,Wollsocken Nordisch,Winter,Socks,M,Black,17.5,2612,67,SUP407,true
+SCK3102-M-WHT,Wollsocken Nordisch,Winter,Socks,M,White,17.5,942,55,SUP969,true
+SCK3102-M-GRY,Wollsocken Nordisch,Winter,Socks,M,Grey,17.5,895,92,SUP858,true
+SCK3102-M-NVY,Wollsocken Nordisch,Winter,Socks,M,Navy,17.5,1429,191,SUP263,true
+SCK3102-M-BEI,Wollsocken Nordisch,Winter,Socks,M,Beige,17.5,3492,168,SUP337,true
+SCK3102-M-RED,Wollsocken Nordisch,Winter,Socks,M,Red,17.5,1511,97,SUP755,true
+SCK3102-M-BLU,Wollsocken Nordisch,Winter,Socks,M,Blue,17.5,3240,57,SUP855,true
+SCK3102-M-GRN,Wollsocken Nordisch,Winter,Socks,M,Green,17.5,1616,165,SUP706,true
+SCK3102-L-BLK,Wollsocken Nordisch,Winter,Socks,L,Black,17.5,36,104,SUP310,true
+SCK3102-L-WHT,Wollsocken Nordisch,Winter,Socks,L,White,17.5,512,197,SUP204,true
+SCK3102-L-GRY,Wollsocken Nordisch,Winter,Socks,L,Grey,17.5,4398,97,SUP474,true
+SCK3102-L-NVY,Wollsocken Nordisch,Winter,Socks,L,Navy,17.5,3748,79,SUP368,true
+SCK3102-L-BEI,Wollsocken Nordisch,Winter,Socks,L,Beige,17.5,4009,185,SUP754,true
+SCK3102-L-RED,Wollsocken Nordisch,Winter,Socks,L,Red,17.5,3183,150,SUP701,true
+SCK3102-L-BLU,Wollsocken Nordisch,Winter,Socks,L,Blue,17.5,2883,167,SUP732,true
+SCK3102-L-GRN,Wollsocken Nordisch,Winter,Socks,L,Green,17.5,2436,71,SUP788,true
+SCK3102-XL-BLK,Wollsocken Nordisch,Winter,Socks,XL,Black,17.5,965,111,SUP412,true
+SCK3102-XL-WHT,Wollsocken Nordisch,Winter,Socks,XL,White,17.5,3058,86,SUP623,true
+SCK3102-XL-GRY,Wollsocken Nordisch,Winter,Socks,XL,Grey,17.5,4885,85,SUP688,true
+SCK3102-XL-NVY,Wollsocken Nordisch,Winter,Socks,XL,Navy,17.5,1521,174,SUP750,true
+SCK3102-XL-BEI,Wollsocken Nordisch,Winter,Socks,XL,Beige,17.5,1419,192,SUP270,true
+SCK3102-XL-RED,Wollsocken Nordisch,Winter,Socks,XL,Red,17.5,1149,97,SUP422,true
+SCK3102-XL-BLU,Wollsocken Nordisch,Winter,Socks,XL,Blue,17.5,439,141,SUP109,true
+SCK3102-XL-GRN,Wollsocken Nordisch,Winter,Socks,XL,Green,17.5,1598,148,SUP675,true
+SCK3250-XS-BLK,Sportsocken Tennis Pro,Sport,Socks,XS,Black,11.9,4054,154,SUP801,true
+SCK3250-XS-WHT,Sportsocken Tennis Pro,Sport,Socks,XS,White,11.9,3636,175,SUP271,true
+SCK3250-XS-GRY,Sportsocken Tennis Pro,Sport,Socks,XS,Grey,11.9,252,106,SUP399,true
+SCK3250-XS-NVY,Sportsocken Tennis Pro,Sport,Socks,XS,Navy,11.9,1841,187,SUP395,true
+SCK3250-XS-BEI,Sportsocken Tennis Pro,Sport,Socks,XS,Beige,11.9,3746,194,SUP860,true
+SCK3250-XS-RED,Sportsocken Tennis Pro,Sport,Socks,XS,Red,11.9,4057,190,SUP623,true
+SCK3250-XS-BLU,Sportsocken Tennis Pro,Sport,Socks,XS,Blue,11.9,935,118,SUP893,true
+SCK3250-XS-GRN,Sportsocken Tennis Pro,Sport,Socks,XS,Green,11.9,3005,188,SUP942,true
+SCK3250-S-BLK,Sportsocken Tennis Pro,Sport,Socks,S,Black,11.9,3615,189,SUP323,false
+SCK3250-S-WHT,Sportsocken Tennis Pro,Sport,Socks,S,White,11.9,838,113,SUP404,true
+SCK3250-S-GRY,Sportsocken Tennis Pro,Sport,Socks,S,Grey,11.9,264,165,SUP369,true
+SCK3250-S-NVY,Sportsocken Tennis Pro,Sport,Socks,S,Navy,11.9,712,162,SUP986,false
+SCK3250-S-BEI,Sportsocken Tennis Pro,Sport,Socks,S,Beige,11.9,1941,103,SUP930,true
+SCK3250-S-RED,Sportsocken Tennis Pro,Sport,Socks,S,Red,11.9,2872,159,SUP269,true
+SCK3250-S-BLU,Sportsocken Tennis Pro,Sport,Socks,S,Blue,11.9,1692,102,SUP924,true
+SCK3250-S-GRN,Sportsocken Tennis Pro,Sport,Socks,S,Green,11.9,2873,186,SUP387,true
+SCK3250-M-BLK,Sportsocken Tennis Pro,Sport,Socks,M,Black,11.9,1379,132,SUP820,true
+SCK3250-M-WHT,Sportsocken Tennis Pro,Sport,Socks,M,White,11.9,4691,118,SUP978,true
+SCK3250-M-GRY,Sportsocken Tennis Pro,Sport,Socks,M,Grey,11.9,780,84,SUP868,true
+SCK3250-M-NVY,Sportsocken Tennis Pro,Sport,Socks,M,Navy,11.9,485,120,SUP987,true
+SCK3250-M-BEI,Sportsocken Tennis Pro,Sport,Socks,M,Beige,11.9,1087,113,SUP249,true
+SCK3250-M-RED,Sportsocken Tennis Pro,Sport,Socks,M,Red,11.9,2027,150,SUP601,true
+SCK3250-M-BLU,Sportsocken Tennis Pro,Sport,Socks,M,Blue,11.9,2201,156,SUP484,true
+SCK3250-M-GRN,Sportsocken Tennis Pro,Sport,Socks,M,Green,11.9,762,153,SUP627,true
+SCK3250-L-BLK,Sportsocken Tennis Pro,Sport,Socks,L,Black,11.9,3023,166,SUP599,true
+SCK3250-L-WHT,Sportsocken Tennis Pro,Sport,Socks,L,White,11.9,20,73,SUP848,false
+SCK3250-L-GRY,Sportsocken Tennis Pro,Sport,Socks,L,Grey,11.9,2934,66,SUP914,true
+SCK3250-L-NVY,Sportsocken Tennis Pro,Sport,Socks,L,Navy,11.9,1784,159,SUP944,true
+SCK3250-L-BEI,Sportsocken Tennis Pro,Sport,Socks,L,Beige,11.9,2199,132,SUP948,true
+SCK3250-L-RED,Sportsocken Tennis Pro,Sport,Socks,L,Red,11.9,4483,197,SUP233,true
+SCK3250-L-BLU,Sportsocken Tennis Pro,Sport,Socks,L,Blue,11.9,3975,137,SUP798,true
+SCK3250-L-GRN,Sportsocken Tennis Pro,Sport,Socks,L,Green,11.9,376,75,SUP741,true
+SCK3250-XL-BLK,Sportsocken Tennis Pro,Sport,Socks,XL,Black,11.9,3764,54,SUP227,false
+SCK3250-XL-WHT,Sportsocken Tennis Pro,Sport,Socks,XL,White,11.9,1294,162,SUP567,true
+SCK3250-XL-GRY,Sportsocken Tennis Pro,Sport,Socks,XL,Grey,11.9,3504,101,SUP805,false
+SCK3250-XL-NVY,Sportsocken Tennis Pro,Sport,Socks,XL,Navy,11.9,2472,90,SUP995,false
+SCK3250-XL-BEI,Sportsocken Tennis Pro,Sport,Socks,XL,Beige,11.9,2244,73,SUP770,true
+SCK3250-XL-RED,Sportsocken Tennis Pro,Sport,Socks,XL,Red,11.9,675,145,SUP780,false
+SCK3250-XL-BLU,Sportsocken Tennis Pro,Sport,Socks,XL,Blue,11.9,1355,63,SUP505,true
+SCK3250-XL-GRN,Sportsocken Tennis Pro,Sport,Socks,XL,Green,11.9,1918,159,SUP771,true
+CHS4100-XS-BLK,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Black,6.5,779,50,SUP318,true
+CHS4100-XS-WHT,Chaussettes Bébé Coton,Kinder,Chaussette,XS,White,6.5,1087,107,SUP631,true
+CHS4100-XS-GRY,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Grey,6.5,76,52,SUP812,true
+CHS4100-XS-NVY,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Navy,6.5,987,158,SUP810,true
+CHS4100-XS-BEI,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Beige,6.5,580,108,SUP492,true
+CHS4100-XS-RED,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Red,6.5,839,76,SUP420,true
+CHS4100-XS-BLU,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Blue,6.5,2451,85,SUP491,true
+CHS4100-XS-GRN,Chaussettes Bébé Coton,Kinder,Chaussette,XS,Green,6.5,1090,86,SUP170,true
+CHS4100-S-BLK,Chaussettes Bébé Coton,Kinder,Chaussette,S,Black,6.5,69,92,SUP550,true
+CHS4100-S-WHT,Chaussettes Bébé Coton,Kinder,Chaussette,S,White,6.5,1745,88,SUP521,true
+CHS4100-S-GRY,Chaussettes Bébé Coton,Kinder,Chaussette,S,Grey,6.5,3624,105,SUP188,true
+CHS4100-S-NVY,Chaussettes Bébé Coton,Kinder,Chaussette,S,Navy,6.5,1146,81,SUP703,true
+CHS4100-S-BEI,Chaussettes Bébé Coton,Kinder,Chaussette,S,Beige,6.5,2879,159,SUP422,true
+CHS4100-S-RED,Chaussettes Bébé Coton,Kinder,Chaussette,S,Red,6.5,2029,120,SUP760,true
+CHS4100-S-BLU,Chaussettes Bébé Coton,Kinder,Chaussette,S,Blue,6.5,4533,122,SUP897,false
+CHS4100-S-GRN,Chaussettes Bébé Coton,Kinder,Chaussette,S,Green,6.5,219,127,SUP310,true
+CHS4100-M-BLK,Chaussettes Bébé Coton,Kinder,Chaussette,M,Black,6.5,4174,98,SUP865,true
+CHS4100-M-WHT,Chaussettes Bébé Coton,Kinder,Chaussette,M,White,6.5,447,111,SUP606,true
+CHS4100-M-GRY,Chaussettes Bébé Coton,Kinder,Chaussette,M,Grey,6.5,1974,177,SUP753,true
+CHS4100-M-NVY,Chaussettes Bébé Coton,Kinder,Chaussette,M,Navy,6.5,4327,53,SUP469,false
+CHS4100-M-BEI,Chaussettes Bébé Coton,Kinder,Chaussette,M,Beige,6.5,1081,149,SUP981,true
+CHS4100-M-RED,Chaussettes Bébé Coton,Kinder,Chaussette,M,Red,6.5,3447,143,SUP659,true
+CHS4100-M-BLU,Chaussettes Bébé Coton,Kinder,Chaussette,M,Blue,6.5,3858,68,SUP117,true
+CHS4100-M-GRN,Chaussettes Bébé Coton,Kinder,Chaussette,M,Green,6.5,112,117,SUP320,true
+CHS4100-L-BLK,Chaussettes Bébé Coton,Kinder,Chaussette,L,Black,6.5,495,151,SUP618,true
+CHS4100-L-WHT,Chaussettes Bébé Coton,Kinder,Chaussette,L,White,6.5,4104,156,SUP533,true
+CHS4100-L-GRY,Chaussettes Bébé Coton,Kinder,Chaussette,L,Grey,6.5,675,187,SUP650,true
+CHS4100-L-NVY,Chaussettes Bébé Coton,Kinder,Chaussette,L,Navy,6.5,2273,71,SUP417,true
+CHS4100-L-BEI,Chaussettes Bébé Coton,Kinder,Chaussette,L,Beige,6.5,1664,89,SUP649,true
+CHS4100-L-RED,Chaussettes Bébé Coton,Kinder,Chaussette,L,Red,6.5,4804,66,SUP417,true
+CHS4100-L-BLU,Chaussettes Bébé Coton,Kinder,Chaussette,L,Blue,6.5,1954,64,SUP350,true
+CHS4100-L-GRN,Chaussettes Bébé Coton,Kinder,Chaussette,L,Green,6.5,3559,79,SUP564,true
+CHS4100-XL-BLK,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Black,6.5,450,129,SUP782,true
+CHS4100-XL-WHT,Chaussettes Bébé Coton,Kinder,Chaussette,XL,White,6.5,1438,80,SUP112,true
+CHS4100-XL-GRY,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Grey,6.5,92,91,SUP608,false
+CHS4100-XL-NVY,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Navy,6.5,4284,182,SUP901,true
+CHS4100-XL-BEI,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Beige,6.5,2123,92,SUP480,true
+CHS4100-XL-RED,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Red,6.5,2201,80,SUP889,true
+CHS4100-XL-BLU,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Blue,6.5,2744,159,SUP378,true
+CHS4100-XL-GRN,Chaussettes Bébé Coton,Kinder,Chaussette,XL,Green,6.5,2154,197,SUP742,true
+SCK4200-XS-BLK,Calzini Uomo Classico,Herren,Socks,XS,Black,10.9,3728,180,SUP468,true
+SCK4200-XS-WHT,Calzini Uomo Classico,Herren,Socks,XS,White,10.9,4643,92,SUP476,true
+SCK4200-XS-GRY,Calzini Uomo Classico,Herren,Socks,XS,Grey,10.9,842,196,SUP790,true
+SCK4200-XS-NVY,Calzini Uomo Classico,Herren,Socks,XS,Navy,10.9,1871,180,SUP102,true
+SCK4200-XS-BEI,Calzini Uomo Classico,Herren,Socks,XS,Beige,10.9,100,112,SUP147,true
+SCK4200-XS-RED,Calzini Uomo Classico,Herren,Socks,XS,Red,10.9,3137,88,SUP283,false
+SCK4200-XS-BLU,Calzini Uomo Classico,Herren,Socks,XS,Blue,10.9,289,191,SUP922,false
+SCK4200-XS-GRN,Calzini Uomo Classico,Herren,Socks,XS,Green,10.9,3435,107,SUP429,true
+SCK4200-S-BLK,Calzini Uomo Classico,Herren,Socks,S,Black,10.9,2620,119,SUP945,true
+SCK4200-S-WHT,Calzini Uomo Classico,Herren,Socks,S,White,10.9,3054,80,SUP614,true
+SCK4200-S-GRY,Calzini Uomo Classico,Herren,Socks,S,Grey,10.9,431,95,SUP328,true
+SCK4200-S-NVY,Calzini Uomo Classico,Herren,Socks,S,Navy,10.9,376,152,SUP170,true
+SCK4200-S-BEI,Calzini Uomo Classico,Herren,Socks,S,Beige,10.9,2312,129,SUP435,true
+SCK4200-S-RED,Calzini Uomo Classico,Herren,Socks,S,Red,10.9,3741,52,SUP477,true
+SCK4200-S-BLU,Calzini Uomo Classico,Herren,Socks,S,Blue,10.9,4618,127,SUP857,true
+SCK4200-S-GRN,Calzini Uomo Classico,Herren,Socks,S,Green,10.9,3800,144,SUP705,false
+SCK4200-M-BLK,Calzini Uomo Classico,Herren,Socks,M,Black,10.9,1600,189,SUP878,true
+SCK4200-M-WHT,Calzini Uomo Classico,Herren,Socks,M,White,10.9,1233,51,SUP519,true
+SCK4200-M-GRY,Calzini Uomo Classico,Herren,Socks,M,Grey,10.9,4436,138,SUP751,true
+SCK4200-M-NVY,Calzini Uomo Classico,Herren,Socks,M,Navy,10.9,78,135,SUP101,true
+SCK4200-M-BEI,Calzini Uomo Classico,Herren,Socks,M,Beige,10.9,3082,128,SUP206,true
+SCK4200-M-RED,Calzini Uomo Classico,Herren,Socks,M,Red,10.9,1951,157,SUP603,false
+SCK4200-M-BLU,Calzini Uomo Classico,Herren,Socks,M,Blue,10.9,1166,121,SUP195,true
+SCK4200-M-GRN,Calzini Uomo Classico,Herren,Socks,M,Green,10.9,1896,183,SUP522,true
+SCK4200-L-BLK,Calzini Uomo Classico,Herren,Socks,L,Black,10.9,3051,167,SUP865,true
+SCK4200-L-WHT,Calzini Uomo Classico,Herren,Socks,L,White,10.9,782,179,SUP236,true
+SCK4200-L-GRY,Calzini Uomo Classico,Herren,Socks,L,Grey,10.9,3230,69,SUP706,true
+SCK4200-L-NVY,Calzini Uomo Classico,Herren,Socks,L,Navy,10.9,3563,83,SUP342,true
+SCK4200-L-BEI,Calzini Uomo Classico,Herren,Socks,L,Beige,10.9,2580,150,SUP817,true
+SCK4200-L-RED,Calzini Uomo Classico,Herren,Socks,L,Red,10.9,2672,131,SUP563,true
+SCK4200-L-BLU,Calzini Uomo Classico,Herren,Socks,L,Blue,10.9,611,101,SUP239,true
+SCK4200-L-GRN,Calzini Uomo Classico,Herren,Socks,L,Green,10.9,4789,77,SUP259,true
+SCK4200-XL-BLK,Calzini Uomo Classico,Herren,Socks,XL,Black,10.9,3682,169,SUP421,true
+SCK4200-XL-WHT,Calzini Uomo Classico,Herren,Socks,XL,White,10.9,4390,141,SUP888,true
+SCK4200-XL-GRY,Calzini Uomo Classico,Herren,Socks,XL,Grey,10.9,2525,168,SUP371,true
+SCK4200-XL-NVY,Calzini Uomo Classico,Herren,Socks,XL,Navy,10.9,740,90,SUP926,true
+SCK4200-XL-BEI,Calzini Uomo Classico,Herren,Socks,XL,Beige,10.9,4942,60,SUP320,true
+SCK4200-XL-RED,Calzini Uomo Classico,Herren,Socks,XL,Red,10.9,2685,87,SUP193,true
+SCK4200-XL-BLU,Calzini Uomo Classico,Herren,Socks,XL,Blue,10.9,2914,151,SUP625,true
+SCK4200-XL-GRN,Calzini Uomo Classico,Herren,Socks,XL,Green,10.9,2448,116,SUP939,false
+COL4350-XS-BLK,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Black,8.5,254,153,SUP975,true
+COL4350-XS-WHT,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,White,8.5,4506,113,SUP196,true
+COL4350-XS-GRY,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Grey,8.5,1145,81,SUP112,true
+COL4350-XS-NVY,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Navy,8.5,1820,83,SUP302,true
+COL4350-XS-BEI,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Beige,8.5,3049,71,SUP696,true
+COL4350-XS-RED,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Red,8.5,614,55,SUP166,true
+COL4350-XS-BLU,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Blue,8.5,3632,82,SUP194,false
+COL4350-XS-GRN,Damen Feinstrümpfe 20 DEN,Damen,Collant,XS,Green,8.5,2716,81,SUP143,false
+COL4350-S-BLK,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Black,8.5,414,93,SUP687,true
+COL4350-S-WHT,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,White,8.5,3235,177,SUP130,true
+COL4350-S-GRY,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Grey,8.5,3495,94,SUP462,true
+COL4350-S-NVY,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Navy,8.5,1533,120,SUP386,true
+COL4350-S-BEI,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Beige,8.5,1217,58,SUP728,true
+COL4350-S-RED,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Red,8.5,2013,125,SUP610,true
+COL4350-S-BLU,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Blue,8.5,4511,172,SUP162,true
+COL4350-S-GRN,Damen Feinstrümpfe 20 DEN,Damen,Collant,S,Green,8.5,3137,85,SUP529,true
+COL4350-M-BLK,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Black,8.5,4307,113,SUP745,false
+COL4350-M-WHT,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,White,8.5,4453,54,SUP491,true
+COL4350-M-GRY,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Grey,8.5,2941,172,SUP657,true
+COL4350-M-NVY,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Navy,8.5,2818,194,SUP614,true
+COL4350-M-BEI,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Beige,8.5,2215,96,SUP126,true
+COL4350-M-RED,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Red,8.5,1794,57,SUP930,true
+COL4350-M-BLU,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Blue,8.5,479,170,SUP642,true
+COL4350-M-GRN,Damen Feinstrümpfe 20 DEN,Damen,Collant,M,Green,8.5,4784,109,SUP263,true
+COL4350-L-BLK,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Black,8.5,1975,118,SUP646,true
+COL4350-L-WHT,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,White,8.5,458,106,SUP689,true
+COL4350-L-GRY,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Grey,8.5,3181,140,SUP959,false
+COL4350-L-NVY,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Navy,8.5,1423,95,SUP342,true
+COL4350-L-BEI,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Beige,8.5,2939,57,SUP820,true
+COL4350-L-RED,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Red,8.5,4650,194,SUP245,true
+COL4350-L-BLU,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Blue,8.5,1542,176,SUP655,true
+COL4350-L-GRN,Damen Feinstrümpfe 20 DEN,Damen,Collant,L,Green,8.5,4017,59,SUP192,true
+COL4350-XL-BLK,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Black,8.5,4928,106,SUP120,true
+COL4350-XL-WHT,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,White,8.5,5,134,SUP728,true
+COL4350-XL-GRY,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Grey,8.5,1068,137,SUP834,true
+COL4350-XL-NVY,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Navy,8.5,2650,65,SUP122,true
+COL4350-XL-BEI,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Beige,8.5,1160,78,SUP966,true
+COL4350-XL-RED,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Red,8.5,2989,68,SUP482,true
+COL4350-XL-BLU,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Blue,8.5,3240,200,SUP203,true
+COL4350-XL-GRN,Damen Feinstrümpfe 20 DEN,Damen,Collant,XL,Green,8.5,2642,84,SUP261,true
+SCK5100-XS-BLK,Trekkingsocken Alpin,Outdoor,Socks,XS,Black,21.0,3578,174,SUP764,true
+SCK5100-XS-WHT,Trekkingsocken Alpin,Outdoor,Socks,XS,White,21.0,4603,141,SUP328,true
+SCK5100-XS-GRY,Trekkingsocken Alpin,Outdoor,Socks,XS,Grey,21.0,1436,146,SUP414,true
+SCK5100-XS-NVY,Trekkingsocken Alpin,Outdoor,Socks,XS,Navy,21.0,2412,82,SUP281,true
+SCK5100-XS-BEI,Trekkingsocken Alpin,Outdoor,Socks,XS,Beige,21.0,4692,150,SUP971,false
+SCK5100-XS-RED,Trekkingsocken Alpin,Outdoor,Socks,XS,Red,21.0,4648,58,SUP286,true
+SCK5100-XS-BLU,Trekkingsocken Alpin,Outdoor,Socks,XS,Blue,21.0,1809,194,SUP206,false
+SCK5100-XS-GRN,Trekkingsocken Alpin,Outdoor,Socks,XS,Green,21.0,1152,134,SUP863,true
+SCK5100-S-BLK,Trekkingsocken Alpin,Outdoor,Socks,S,Black,21.0,2841,131,SUP271,true
+SCK5100-S-WHT,Trekkingsocken Alpin,Outdoor,Socks,S,White,21.0,726,135,SUP557,true
+SCK5100-S-GRY,Trekkingsocken Alpin,Outdoor,Socks,S,Grey,21.0,1717,113,SUP809,true
+SCK5100-S-NVY,Trekkingsocken Alpin,Outdoor,Socks,S,Navy,21.0,2102,77,SUP837,true
+SCK5100-S-BEI,Trekkingsocken Alpin,Outdoor,Socks,S,Beige,21.0,3161,162,SUP850,true
+SCK5100-S-RED,Trekkingsocken Alpin,Outdoor,Socks,S,Red,21.0,1362,155,SUP604,true
+SCK5100-S-BLU,Trekkingsocken Alpin,Outdoor,Socks,S,Blue,21.0,2877,189,SUP484,true
+SCK5100-S-GRN,Trekkingsocken Alpin,Outdoor,Socks,S,Green,21.0,3927,197,SUP766,true
+SCK5100-M-BLK,Trekkingsocken Alpin,Outdoor,Socks,M,Black,21.0,1847,91,SUP562,true
+SCK5100-M-WHT,Trekkingsocken Alpin,Outdoor,Socks,M,White,21.0,273,125,SUP120,true
+SCK5100-M-GRY,Trekkingsocken Alpin,Outdoor,Socks,M,Grey,21.0,857,68,SUP450,true
+SCK5100-M-NVY,Trekkingsocken Alpin,Outdoor,Socks,M,Navy,21.0,3075,91,SUP849,true
+SCK5100-M-BEI,Trekkingsocken Alpin,Outdoor,Socks,M,Beige,21.0,762,136,SUP708,false
+SCK5100-M-RED,Trekkingsocken Alpin,Outdoor,Socks,M,Red,21.0,3954,57,SUP541,false
+SCK5100-M-BLU,Trekkingsocken Alpin,Outdoor,Socks,M,Blue,21.0,1351,161,SUP260,true
+SCK5100-M-GRN,Trekkingsocken Alpin,Outdoor,Socks,M,Green,21.0,2712,102,SUP294,true
+SCK5100-L-BLK,Trekkingsocken Alpin,Outdoor,Socks,L,Black,21.0,4539,188,SUP371,true
+SCK5100-L-WHT,Trekkingsocken Alpin,Outdoor,Socks,L,White,21.0,2436,110,SUP198,true
+SCK5100-L-GRY,Trekkingsocken Alpin,Outdoor,Socks,L,Grey,21.0,4683,190,SUP960,true
+SCK5100-L-NVY,Trekkingsocken Alpin,Outdoor,Socks,L,Navy,21.0,446,142,SUP103,true
+SCK5100-L-BEI,Trekkingsocken Alpin,Outdoor,Socks,L,Beige,21.0,2412,172,SUP304,true
+SCK5100-L-RED,Trekkingsocken Alpin,Outdoor,Socks,L,Red,21.0,1695,93,SUP753,true
+SCK5100-L-BLU,Trekkingsocken Alpin,Outdoor,Socks,L,Blue,21.0,671,171,SUP964,true
+SCK5100-L-GRN,Trekkingsocken Alpin,Outdoor,Socks,L,Green,21.0,3256,170,SUP600,true
+SCK5100-XL-BLK,Trekkingsocken Alpin,Outdoor,Socks,XL,Black,21.0,2170,73,SUP757,true
+SCK5100-XL-WHT,Trekkingsocken Alpin,Outdoor,Socks,XL,White,21.0,1514,144,SUP490,true
+SCK5100-XL-GRY,Trekkingsocken Alpin,Outdoor,Socks,XL,Grey,21.0,3651,61,SUP369,true
+SCK5100-XL-NVY,Trekkingsocken Alpin,Outdoor,Socks,XL,Navy,21.0,2157,107,SUP957,true
+SCK5100-XL-BEI,Trekkingsocken Alpin,Outdoor,Socks,XL,Beige,21.0,504,88,SUP870,true
+SCK5100-XL-RED,Trekkingsocken Alpin,Outdoor,Socks,XL,Red,21.0,792,71,SUP784,true
+SCK5100-XL-BLU,Trekkingsocken Alpin,Outdoor,Socks,XL,Blue,21.0,4435,155,SUP874,true
+SCK5100-XL-GRN,Trekkingsocken Alpin,Outdoor,Socks,XL,Green,21.0,4535,65,SUP960,true
+SCK5200-XS-BLK,Fahrradsocken Aero,Sport,Socks,XS,Black,13.5,4280,157,SUP648,true
+SCK5200-XS-WHT,Fahrradsocken Aero,Sport,Socks,XS,White,13.5,3889,196,SUP341,true
+SCK5200-XS-GRY,Fahrradsocken Aero,Sport,Socks,XS,Grey,13.5,646,151,SUP974,true
+SCK5200-XS-NVY,Fahrradsocken Aero,Sport,Socks,XS,Navy,13.5,4113,196,SUP629,true
+SCK5200-XS-BEI,Fahrradsocken Aero,Sport,Socks,XS,Beige,13.5,1207,80,SUP875,true
+SCK5200-XS-RED,Fahrradsocken Aero,Sport,Socks,XS,Red,13.5,1369,104,SUP927,true
+SCK5200-XS-BLU,Fahrradsocken Aero,Sport,Socks,XS,Blue,13.5,349,158,SUP180,false
+SCK5200-XS-GRN,Fahrradsocken Aero,Sport,Socks,XS,Green,13.5,3566,101,SUP942,true
+SCK5200-S-BLK,Fahrradsocken Aero,Sport,Socks,S,Black,13.5,4874,116,SUP427,false
+SCK5200-S-WHT,Fahrradsocken Aero,Sport,Socks,S,White,13.5,548,72,SUP497,true
+SCK5200-S-GRY,Fahrradsocken Aero,Sport,Socks,S,Grey,13.5,4522,133,SUP977,true
+SCK5200-S-NVY,Fahrradsocken Aero,Sport,Socks,S,Navy,13.5,3753,53,SUP905,true
+SCK5200-S-BEI,Fahrradsocken Aero,Sport,Socks,S,Beige,13.5,4813,183,SUP900,true
+SCK5200-S-RED,Fahrradsocken Aero,Sport,Socks,S,Red,13.5,3395,88,SUP251,true
+SCK5200-S-BLU,Fahrradsocken Aero,Sport,Socks,S,Blue,13.5,4773,75,SUP208,true
+SCK5200-S-GRN,Fahrradsocken Aero,Sport,Socks,S,Green,13.5,827,123,SUP988,true
+SCK5200-M-BLK,Fahrradsocken Aero,Sport,Socks,M,Black,13.5,2816,155,SUP370,true
+SCK5200-M-WHT,Fahrradsocken Aero,Sport,Socks,M,White,13.5,3977,196,SUP723,true
+SCK5200-M-GRY,Fahrradsocken Aero,Sport,Socks,M,Grey,13.5,1410,120,SUP512,true
+SCK5200-M-NVY,Fahrradsocken Aero,Sport,Socks,M,Navy,13.5,4986,152,SUP139,true
+SCK5200-M-BEI,Fahrradsocken Aero,Sport,Socks,M,Beige,13.5,2715,110,SUP150,true
+SCK5200-M-RED,Fahrradsocken Aero,Sport,Socks,M,Red,13.5,2200,145,SUP120,true
+SCK5200-M-BLU,Fahrradsocken Aero,Sport,Socks,M,Blue,13.5,2482,129,SUP387,true
+SCK5200-M-GRN,Fahrradsocken Aero,Sport,Socks,M,Green,13.5,804,108,SUP237,true
+SCK5200-L-BLK,Fahrradsocken Aero,Sport,Socks,L,Black,13.5,3629,132,SUP375,true
+SCK5200-L-WHT,Fahrradsocken Aero,Sport,Socks,L,White,13.5,4955,72,SUP292,true
+SCK5200-L-GRY,Fahrradsocken Aero,Sport,Socks,L,Grey,13.5,3335,174,SUP877,true
+SCK5200-L-NVY,Fahrradsocken Aero,Sport,Socks,L,Navy,13.5,3063,64,SUP627,true
+SCK5200-L-BEI,Fahrradsocken Aero,Sport,Socks,L,Beige,13.5,537,129,SUP826,true
+SCK5200-L-RED,Fahrradsocken Aero,Sport,Socks,L,Red,13.5,1111,184,SUP682,true
+SCK5200-L-BLU,Fahrradsocken Aero,Sport,Socks,L,Blue,13.5,1579,101,SUP957,true
+SCK5200-L-GRN,Fahrradsocken Aero,Sport,Socks,L,Green,13.5,270,166,SUP151,false
+SCK5200-XL-BLK,Fahrradsocken Aero,Sport,Socks,XL,Black,13.5,1631,120,SUP477,true
+SCK5200-XL-WHT,Fahrradsocken Aero,Sport,Socks,XL,White,13.5,4137,151,SUP750,false
+SCK5200-XL-GRY,Fahrradsocken Aero,Sport,Socks,XL,Grey,13.5,250,111,SUP481,true
+SCK5200-XL-NVY,Fahrradsocken Aero,Sport,Socks,XL,Navy,13.5,3654,95,SUP991,true
+SCK5200-XL-BEI,Fahrradsocken Aero,Sport,Socks,XL,Beige,13.5,4516,139,SUP452,true
+SCK5200-XL-RED,Fahrradsocken Aero,Sport,Socks,XL,Red,13.5,2118,73,SUP391,true
+SCK5200-XL-BLU,Fahrradsocken Aero,Sport,Socks,XL,Blue,13.5,406,91,SUP974,true
+SCK5200-XL-GRN,Fahrradsocken Aero,Sport,Socks,XL,Green,13.5,1755,106,SUP762,true
+CHS6100-XS-BLK,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Black,12.9,1693,118,SUP767,true
+CHS6100-XS-WHT,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,White,12.9,164,52,SUP585,false
+CHS6100-XS-GRY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Grey,12.9,1418,52,SUP329,true
+CHS6100-XS-NVY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Navy,12.9,2502,120,SUP533,true
+CHS6100-XS-BEI,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Beige,12.9,2856,167,SUP358,true
+CHS6100-XS-RED,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Red,12.9,2475,183,SUP944,true
+CHS6100-XS-BLU,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Blue,12.9,4788,76,SUP107,true
+CHS6100-XS-GRN,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XS,Green,12.9,3065,193,SUP762,true
+CHS6100-S-BLK,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Black,12.9,2315,126,SUP800,true
+CHS6100-S-WHT,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,White,12.9,522,136,SUP383,true
+CHS6100-S-GRY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Grey,12.9,2268,116,SUP771,true
+CHS6100-S-NVY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Navy,12.9,2447,98,SUP253,true
+CHS6100-S-BEI,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Beige,12.9,1968,64,SUP924,true
+CHS6100-S-RED,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Red,12.9,4915,153,SUP776,true
+CHS6100-S-BLU,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Blue,12.9,1146,56,SUP771,true
+CHS6100-S-GRN,Yoga-Socken Anti-Rutsch,Sport,Chaussette,S,Green,12.9,2421,116,SUP528,true
+CHS6100-M-BLK,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Black,12.9,289,199,SUP825,false
+CHS6100-M-WHT,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,White,12.9,1555,137,SUP843,true
+CHS6100-M-GRY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Grey,12.9,4379,171,SUP787,true
+CHS6100-M-NVY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Navy,12.9,2459,93,SUP960,true
+CHS6100-M-BEI,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Beige,12.9,4573,96,SUP400,true
+CHS6100-M-RED,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Red,12.9,1048,116,SUP842,true
+CHS6100-M-BLU,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Blue,12.9,1499,135,SUP770,true
+CHS6100-M-GRN,Yoga-Socken Anti-Rutsch,Sport,Chaussette,M,Green,12.9,2910,107,SUP862,true
+CHS6100-L-BLK,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Black,12.9,3444,134,SUP480,true
+CHS6100-L-WHT,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,White,12.9,2408,168,SUP971,true
+CHS6100-L-GRY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Grey,12.9,439,199,SUP694,false
+CHS6100-L-NVY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Navy,12.9,583,170,SUP299,true
+CHS6100-L-BEI,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Beige,12.9,3126,185,SUP405,true
+CHS6100-L-RED,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Red,12.9,1235,85,SUP305,true
+CHS6100-L-BLU,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Blue,12.9,4664,167,SUP246,true
+CHS6100-L-GRN,Yoga-Socken Anti-Rutsch,Sport,Chaussette,L,Green,12.9,1477,70,SUP599,true
+CHS6100-XL-BLK,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Black,12.9,1448,130,SUP749,true
+CHS6100-XL-WHT,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,White,12.9,3703,120,SUP314,true
+CHS6100-XL-GRY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Grey,12.9,1381,197,SUP882,true
+CHS6100-XL-NVY,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Navy,12.9,721,83,SUP729,true
+CHS6100-XL-BEI,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Beige,12.9,3517,153,SUP539,false
+CHS6100-XL-RED,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Red,12.9,3140,51,SUP138,true
+CHS6100-XL-BLU,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Blue,12.9,3056,53,SUP429,true
+CHS6100-XL-GRN,Yoga-Socken Anti-Rutsch,Sport,Chaussette,XL,Green,12.9,4350,98,SUP118,true
+COL6200-XS-BLK,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Black,11.5,2038,107,SUP810,true
+COL6200-XS-WHT,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,White,11.5,2556,83,SUP205,true
+COL6200-XS-GRY,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Grey,11.5,4822,128,SUP271,true
+COL6200-XS-NVY,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Navy,11.5,374,126,SUP397,true
+COL6200-XS-BEI,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Beige,11.5,4262,184,SUP445,true
+COL6200-XS-RED,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Red,11.5,1096,137,SUP601,true
+COL6200-XS-BLU,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Blue,11.5,1543,92,SUP931,true
+COL6200-XS-GRN,Herren Kniestrümpfe Ribbed,Herren,Collant,XS,Green,11.5,1871,107,SUP844,false
+COL6200-S-BLK,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Black,11.5,1730,55,SUP703,true
+COL6200-S-WHT,Herren Kniestrümpfe Ribbed,Herren,Collant,S,White,11.5,1008,143,SUP828,true
+COL6200-S-GRY,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Grey,11.5,306,146,SUP997,true
+COL6200-S-NVY,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Navy,11.5,4380,62,SUP708,false
+COL6200-S-BEI,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Beige,11.5,885,55,SUP149,true
+COL6200-S-RED,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Red,11.5,3414,163,SUP489,true
+COL6200-S-BLU,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Blue,11.5,2070,171,SUP818,true
+COL6200-S-GRN,Herren Kniestrümpfe Ribbed,Herren,Collant,S,Green,11.5,76,127,SUP530,true
+COL6200-M-BLK,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Black,11.5,4262,119,SUP737,true
+COL6200-M-WHT,Herren Kniestrümpfe Ribbed,Herren,Collant,M,White,11.5,1123,157,SUP950,true
+COL6200-M-GRY,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Grey,11.5,4190,80,SUP389,true
+COL6200-M-NVY,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Navy,11.5,870,177,SUP303,true
+COL6200-M-BEI,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Beige,11.5,2154,183,SUP306,true
+COL6200-M-RED,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Red,11.5,3356,125,SUP264,true
+COL6200-M-BLU,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Blue,11.5,4066,103,SUP804,false
+COL6200-M-GRN,Herren Kniestrümpfe Ribbed,Herren,Collant,M,Green,11.5,2708,110,SUP102,true
+COL6200-L-BLK,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Black,11.5,729,78,SUP955,true
+COL6200-L-WHT,Herren Kniestrümpfe Ribbed,Herren,Collant,L,White,11.5,4047,88,SUP192,true
+COL6200-L-GRY,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Grey,11.5,614,75,SUP362,true
+COL6200-L-NVY,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Navy,11.5,3741,125,SUP370,true
+COL6200-L-BEI,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Beige,11.5,817,94,SUP995,true
+COL6200-L-RED,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Red,11.5,2380,142,SUP920,true
+COL6200-L-BLU,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Blue,11.5,3489,79,SUP197,true
+COL6200-L-GRN,Herren Kniestrümpfe Ribbed,Herren,Collant,L,Green,11.5,375,52,SUP972,true
+COL6200-XL-BLK,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Black,11.5,1396,134,SUP466,true
+COL6200-XL-WHT,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,White,11.5,2197,73,SUP481,true
+COL6200-XL-GRY,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Grey,11.5,1498,79,SUP510,true
+COL6200-XL-NVY,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Navy,11.5,3739,119,SUP955,true
+COL6200-XL-BEI,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Beige,11.5,3917,157,SUP764,true
+COL6200-XL-RED,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Red,11.5,1366,78,SUP235,true
+COL6200-XL-BLU,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Blue,11.5,480,90,SUP206,true
+COL6200-XL-GRN,Herren Kniestrümpfe Ribbed,Herren,Collant,XL,Green,11.5,4839,173,SUP921,true
+CHS6300-XS-BLK,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Black,9.9,3589,96,SUP725,true
+CHS6300-XS-WHT,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,White,9.9,2937,57,SUP983,true
+CHS6300-XS-GRY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Grey,9.9,1070,173,SUP599,true
+CHS6300-XS-NVY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Navy,9.9,3369,162,SUP147,true
+CHS6300-XS-BEI,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Beige,9.9,2574,53,SUP821,true
+CHS6300-XS-RED,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Red,9.9,4299,197,SUP841,true
+CHS6300-XS-BLU,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Blue,9.9,2771,182,SUP635,true
+CHS6300-XS-GRN,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XS,Green,9.9,780,160,SUP777,true
+CHS6300-S-BLK,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Black,9.9,3947,138,SUP779,true
+CHS6300-S-WHT,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,White,9.9,3152,88,SUP959,true
+CHS6300-S-GRY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Grey,9.9,447,52,SUP758,false
+CHS6300-S-NVY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Navy,9.9,4141,170,SUP972,true
+CHS6300-S-BEI,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Beige,9.9,1354,69,SUP869,true
+CHS6300-S-RED,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Red,9.9,1973,134,SUP384,true
+CHS6300-S-BLU,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Blue,9.9,1824,190,SUP758,true
+CHS6300-S-GRN,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,S,Green,9.9,1925,70,SUP570,true
+CHS6300-M-BLK,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Black,9.9,4694,164,SUP190,true
+CHS6300-M-WHT,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,White,9.9,3662,130,SUP221,false
+CHS6300-M-GRY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Grey,9.9,145,76,SUP513,true
+CHS6300-M-NVY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Navy,9.9,4564,190,SUP100,true
+CHS6300-M-BEI,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Beige,9.9,4949,127,SUP620,true
+CHS6300-M-RED,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Red,9.9,3737,137,SUP472,true
+CHS6300-M-BLU,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Blue,9.9,1826,166,SUP439,true
+CHS6300-M-GRN,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,M,Green,9.9,4914,171,SUP833,true
+CHS6300-L-BLK,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Black,9.9,3707,79,SUP199,true
+CHS6300-L-WHT,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,White,9.9,1816,50,SUP449,true
+CHS6300-L-GRY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Grey,9.9,2391,190,SUP634,true
+CHS6300-L-NVY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Navy,9.9,870,61,SUP268,true
+CHS6300-L-BEI,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Beige,9.9,3352,77,SUP360,true
+CHS6300-L-RED,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Red,9.9,1536,80,SUP972,true
+CHS6300-L-BLU,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Blue,9.9,3744,98,SUP833,true
+CHS6300-L-GRN,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,L,Green,9.9,3395,61,SUP748,true
+CHS6300-XL-BLK,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Black,9.9,4823,81,SUP890,true
+CHS6300-XL-WHT,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,White,9.9,3746,200,SUP616,true
+CHS6300-XL-GRY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Grey,9.9,4086,51,SUP643,true
+CHS6300-XL-NVY,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Navy,9.9,4532,160,SUP958,true
+CHS6300-XL-BEI,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Beige,9.9,4164,95,SUP808,true
+CHS6300-XL-RED,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Red,9.9,1051,76,SUP496,true
+CHS6300-XL-BLU,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Blue,9.9,4965,132,SUP616,true
+CHS6300-XL-GRN,Damen Sneaker-Socken Pastel 3er,Sneaker,Chaussette,XL,Green,9.9,3429,113,SUP380,true
+COL7100-XS-BLK,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Black,26.9,2808,125,SUP563,true
+COL7100-XS-WHT,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,White,26.9,1131,155,SUP716,true
+COL7100-XS-GRY,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Grey,26.9,4196,126,SUP963,true
+COL7100-XS-NVY,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Navy,26.9,2571,191,SUP747,true
+COL7100-XS-BEI,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Beige,26.9,1717,124,SUP803,true
+COL7100-XS-RED,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Red,26.9,1086,95,SUP615,true
+COL7100-XS-BLU,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Blue,26.9,2640,79,SUP879,true
+COL7100-XS-GRN,Kompressionsstrümpfe Reise L,Kompression,Collant,XS,Green,26.9,3935,199,SUP684,false
+COL7100-S-BLK,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Black,26.9,3419,186,SUP392,true
+COL7100-S-WHT,Kompressionsstrümpfe Reise L,Kompression,Collant,S,White,26.9,3460,53,SUP635,true
+COL7100-S-GRY,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Grey,26.9,3120,87,SUP154,true
+COL7100-S-NVY,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Navy,26.9,1637,118,SUP868,true
+COL7100-S-BEI,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Beige,26.9,2347,114,SUP249,true
+COL7100-S-RED,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Red,26.9,2417,102,SUP871,true
+COL7100-S-BLU,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Blue,26.9,2938,165,SUP204,true
+COL7100-S-GRN,Kompressionsstrümpfe Reise L,Kompression,Collant,S,Green,26.9,4602,107,SUP860,true
+COL7100-M-BLK,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Black,26.9,3185,110,SUP623,true
+COL7100-M-WHT,Kompressionsstrümpfe Reise L,Kompression,Collant,M,White,26.9,2356,62,SUP490,true
+COL7100-M-GRY,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Grey,26.9,2561,191,SUP155,true
+COL7100-M-NVY,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Navy,26.9,2058,101,SUP735,true
+COL7100-M-BEI,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Beige,26.9,3629,107,SUP748,true
+COL7100-M-RED,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Red,26.9,3012,200,SUP659,true
+COL7100-M-BLU,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Blue,26.9,1609,99,SUP401,true
+COL7100-M-GRN,Kompressionsstrümpfe Reise L,Kompression,Collant,M,Green,26.9,610,97,SUP277,true
+COL7100-L-BLK,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Black,26.9,977,146,SUP141,true
+COL7100-L-WHT,Kompressionsstrümpfe Reise L,Kompression,Collant,L,White,26.9,4559,117,SUP233,true
+COL7100-L-GRY,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Grey,26.9,2089,51,SUP438,true
+COL7100-L-NVY,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Navy,26.9,1268,60,SUP257,false
+COL7100-L-BEI,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Beige,26.9,4889,63,SUP892,false
+COL7100-L-RED,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Red,26.9,2467,175,SUP908,true
+COL7100-L-BLU,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Blue,26.9,2933,68,SUP902,true
+COL7100-L-GRN,Kompressionsstrümpfe Reise L,Kompression,Collant,L,Green,26.9,4304,106,SUP288,true
+COL7100-XL-BLK,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Black,26.9,4138,90,SUP525,true
+COL7100-XL-WHT,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,White,26.9,3304,73,SUP457,true
+COL7100-XL-GRY,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Grey,26.9,1747,134,SUP439,true
+COL7100-XL-NVY,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Navy,26.9,1789,185,SUP586,false
+COL7100-XL-BEI,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Beige,26.9,72,79,SUP784,true
+COL7100-XL-RED,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Red,26.9,1968,112,SUP140,true
+COL7100-XL-BLU,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Blue,26.9,2629,147,SUP915,false
+COL7100-XL-GRN,Kompressionsstrümpfe Reise L,Kompression,Collant,XL,Green,26.9,3161,115,SUP653,true
+SCK7200-XS-BLK,Skisocken Thermo Pro,Winter,Socks,XS,Black,22.5,202,182,SUP941,true
+SCK7200-XS-WHT,Skisocken Thermo Pro,Winter,Socks,XS,White,22.5,4213,180,SUP556,true
+SCK7200-XS-GRY,Skisocken Thermo Pro,Winter,Socks,XS,Grey,22.5,2428,99,SUP428,true
+SCK7200-XS-NVY,Skisocken Thermo Pro,Winter,Socks,XS,Navy,22.5,786,92,SUP891,true
+SCK7200-XS-BEI,Skisocken Thermo Pro,Winter,Socks,XS,Beige,22.5,60,66,SUP315,true
+SCK7200-XS-RED,Skisocken Thermo Pro,Winter,Socks,XS,Red,22.5,1746,158,SUP955,true
+SCK7200-XS-BLU,Skisocken Thermo Pro,Winter,Socks,XS,Blue,22.5,4405,161,SUP762,true
+SCK7200-XS-GRN,Skisocken Thermo Pro,Winter,Socks,XS,Green,22.5,590,89,SUP124,true
+SCK7200-S-BLK,Skisocken Thermo Pro,Winter,Socks,S,Black,22.5,2717,59,SUP189,true
+SCK7200-S-WHT,Skisocken Thermo Pro,Winter,Socks,S,White,22.5,1458,114,SUP671,true
+SCK7200-S-GRY,Skisocken Thermo Pro,Winter,Socks,S,Grey,22.5,1864,116,SUP517,true
+SCK7200-S-NVY,Skisocken Thermo Pro,Winter,Socks,S,Navy,22.5,3313,160,SUP423,true
+SCK7200-S-BEI,Skisocken Thermo Pro,Winter,Socks,S,Beige,22.5,969,186,SUP106,true
+SCK7200-S-RED,Skisocken Thermo Pro,Winter,Socks,S,Red,22.5,518,199,SUP146,true
+SCK7200-S-BLU,Skisocken Thermo Pro,Winter,Socks,S,Blue,22.5,594,141,SUP614,true
+SCK7200-S-GRN,Skisocken Thermo Pro,Winter,Socks,S,Green,22.5,2468,72,SUP388,true
+SCK7200-M-BLK,Skisocken Thermo Pro,Winter,Socks,M,Black,22.5,3585,147,SUP504,true
+SCK7200-M-WHT,Skisocken Thermo Pro,Winter,Socks,M,White,22.5,252,171,SUP260,true
+SCK7200-M-GRY,Skisocken Thermo Pro,Winter,Socks,M,Grey,22.5,1117,150,SUP915,true
+SCK7200-M-NVY,Skisocken Thermo Pro,Winter,Socks,M,Navy,22.5,4470,125,SUP749,true
+SCK7200-M-BEI,Skisocken Thermo Pro,Winter,Socks,M,Beige,22.5,3056,52,SUP666,true
+SCK7200-M-RED,Skisocken Thermo Pro,Winter,Socks,M,Red,22.5,1158,81,SUP142,true
+SCK7200-M-BLU,Skisocken Thermo Pro,Winter,Socks,M,Blue,22.5,4887,150,SUP650,true
+SCK7200-M-GRN,Skisocken Thermo Pro,Winter,Socks,M,Green,22.5,697,128,SUP315,true
+SCK7200-L-BLK,Skisocken Thermo Pro,Winter,Socks,L,Black,22.5,2816,104,SUP522,false
+SCK7200-L-WHT,Skisocken Thermo Pro,Winter,Socks,L,White,22.5,4198,86,SUP264,true
+SCK7200-L-GRY,Skisocken Thermo Pro,Winter,Socks,L,Grey,22.5,2070,99,SUP217,true
+SCK7200-L-NVY,Skisocken Thermo Pro,Winter,Socks,L,Navy,22.5,4647,63,SUP971,true
+SCK7200-L-BEI,Skisocken Thermo Pro,Winter,Socks,L,Beige,22.5,4496,168,SUP760,true
+SCK7200-L-RED,Skisocken Thermo Pro,Winter,Socks,L,Red,22.5,2381,67,SUP356,true
+SCK7200-L-BLU,Skisocken Thermo Pro,Winter,Socks,L,Blue,22.5,4756,174,SUP438,true
+SCK7200-L-GRN,Skisocken Thermo Pro,Winter,Socks,L,Green,22.5,1921,75,SUP391,true
+SCK7200-XL-BLK,Skisocken Thermo Pro,Winter,Socks,XL,Black,22.5,1585,131,SUP597,true
+SCK7200-XL-WHT,Skisocken Thermo Pro,Winter,Socks,XL,White,22.5,2504,199,SUP256,true
+SCK7200-XL-GRY,Skisocken Thermo Pro,Winter,Socks,XL,Grey,22.5,2985,130,SUP538,true
+SCK7200-XL-NVY,Skisocken Thermo Pro,Winter,Socks,XL,Navy,22.5,2565,113,SUP904,true
+SCK7200-XL-BEI,Skisocken Thermo Pro,Winter,Socks,XL,Beige,22.5,3572,120,SUP960,true
+SCK7200-XL-RED,Skisocken Thermo Pro,Winter,Socks,XL,Red,22.5,2716,172,SUP573,true
+SCK7200-XL-BLU,Skisocken Thermo Pro,Winter,Socks,XL,Blue,22.5,2502,174,SUP664,true
+SCK7200-XL-GRN,Skisocken Thermo Pro,Winter,Socks,XL,Green,22.5,4969,70,SUP961,true
+SCK8100-XS-BLK,Sommersocken Leinen,Herren,Socks,XS,Black,14.5,1146,187,SUP301,true
+SCK8100-XS-WHT,Sommersocken Leinen,Herren,Socks,XS,White,14.5,626,69,SUP119,true
+SCK8100-XS-GRY,Sommersocken Leinen,Herren,Socks,XS,Grey,14.5,255,198,SUP692,true
+SCK8100-XS-NVY,Sommersocken Leinen,Herren,Socks,XS,Navy,14.5,4833,104,SUP137,true
+SCK8100-XS-BEI,Sommersocken Leinen,Herren,Socks,XS,Beige,14.5,4452,188,SUP583,true
+SCK8100-XS-RED,Sommersocken Leinen,Herren,Socks,XS,Red,14.5,1217,143,SUP501,true
+SCK8100-XS-BLU,Sommersocken Leinen,Herren,Socks,XS,Blue,14.5,4830,124,SUP237,true
+SCK8100-XS-GRN,Sommersocken Leinen,Herren,Socks,XS,Green,14.5,4181,73,SUP506,true
+SCK8100-S-BLK,Sommersocken Leinen,Herren,Socks,S,Black,14.5,86,111,SUP968,false
+SCK8100-S-WHT,Sommersocken Leinen,Herren,Socks,S,White,14.5,1358,181,SUP243,true
+SCK8100-S-GRY,Sommersocken Leinen,Herren,Socks,S,Grey,14.5,1467,194,SUP679,true
+SCK8100-S-NVY,Sommersocken Leinen,Herren,Socks,S,Navy,14.5,1197,173,SUP467,true
+SCK8100-S-BEI,Sommersocken Leinen,Herren,Socks,S,Beige,14.5,3994,109,SUP164,true
+SCK8100-S-RED,Sommersocken Leinen,Herren,Socks,S,Red,14.5,1917,60,SUP784,true
+SCK8100-S-BLU,Sommersocken Leinen,Herren,Socks,S,Blue,14.5,2959,149,SUP580,false
+SCK8100-S-GRN,Sommersocken Leinen,Herren,Socks,S,Green,14.5,380,60,SUP764,true
+SCK8100-M-BLK,Sommersocken Leinen,Herren,Socks,M,Black,14.5,4271,120,SUP954,true
+SCK8100-M-WHT,Sommersocken Leinen,Herren,Socks,M,White,14.5,4740,189,SUP683,true
+SCK8100-M-GRY,Sommersocken Leinen,Herren,Socks,M,Grey,14.5,3100,143,SUP701,true
+SCK8100-M-NVY,Sommersocken Leinen,Herren,Socks,M,Navy,14.5,637,182,SUP357,true
+SCK8100-M-BEI,Sommersocken Leinen,Herren,Socks,M,Beige,14.5,1825,182,SUP515,true
+SCK8100-M-RED,Sommersocken Leinen,Herren,Socks,M,Red,14.5,2826,174,SUP911,true
+SCK8100-M-BLU,Sommersocken Leinen,Herren,Socks,M,Blue,14.5,4949,51,SUP613,true
+SCK8100-M-GRN,Sommersocken Leinen,Herren,Socks,M,Green,14.5,3603,92,SUP335,true
+SCK8100-L-BLK,Sommersocken Leinen,Herren,Socks,L,Black,14.5,2300,104,SUP253,true
+SCK8100-L-WHT,Sommersocken Leinen,Herren,Socks,L,White,14.5,2967,80,SUP776,true
+SCK8100-L-GRY,Sommersocken Leinen,Herren,Socks,L,Grey,14.5,2705,79,SUP593,true
+SCK8100-L-NVY,Sommersocken Leinen,Herren,Socks,L,Navy,14.5,3924,103,SUP704,true
+SCK8100-L-BEI,Sommersocken Leinen,Herren,Socks,L,Beige,14.5,3366,55,SUP349,true
+SCK8100-L-RED,Sommersocken Leinen,Herren,Socks,L,Red,14.5,4698,91,SUP237,true
+SCK8100-L-BLU,Sommersocken Leinen,Herren,Socks,L,Blue,14.5,321,196,SUP250,true
+SCK8100-L-GRN,Sommersocken Leinen,Herren,Socks,L,Green,14.5,2115,96,SUP629,false
+SCK8100-XL-BLK,Sommersocken Leinen,Herren,Socks,XL,Black,14.5,4909,194,SUP752,true
+SCK8100-XL-WHT,Sommersocken Leinen,Herren,Socks,XL,White,14.5,2322,71,SUP321,true
+SCK8100-XL-GRY,Sommersocken Leinen,Herren,Socks,XL,Grey,14.5,3861,173,SUP274,true
+SCK8100-XL-NVY,Sommersocken Leinen,Herren,Socks,XL,Navy,14.5,3365,86,SUP913,true
+SCK8100-XL-BEI,Sommersocken Leinen,Herren,Socks,XL,Beige,14.5,1489,180,SUP370,true
+SCK8100-XL-RED,Sommersocken Leinen,Herren,Socks,XL,Red,14.5,2807,166,SUP710,true
+SCK8100-XL-BLU,Sommersocken Leinen,Herren,Socks,XL,Blue,14.5,1882,146,SUP494,true
+SCK8100-XL-GRN,Sommersocken Leinen,Herren,Socks,XL,Green,14.5,135,101,SUP635,true
+SCK8200-XS-BLK,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Black,15.9,4131,157,SUP946,true
+SCK8200-XS-WHT,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,White,15.9,788,95,SUP587,false
+SCK8200-XS-GRY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Grey,15.9,4913,59,SUP998,true
+SCK8200-XS-NVY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Navy,15.9,4123,80,SUP195,true
+SCK8200-XS-BEI,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Beige,15.9,1067,188,SUP947,true
+SCK8200-XS-RED,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Red,15.9,3534,183,SUP530,true
+SCK8200-XS-BLU,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Blue,15.9,355,185,SUP539,true
+SCK8200-XS-GRN,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XS,Green,15.9,3949,147,SUP458,true
+SCK8200-S-BLK,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Black,15.9,4719,75,SUP535,true
+SCK8200-S-WHT,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,White,15.9,3908,109,SUP979,true
+SCK8200-S-GRY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Grey,15.9,4901,189,SUP518,true
+SCK8200-S-NVY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Navy,15.9,44,51,SUP691,true
+SCK8200-S-BEI,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Beige,15.9,4257,51,SUP484,true
+SCK8200-S-RED,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Red,15.9,2587,154,SUP470,true
+SCK8200-S-BLU,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Blue,15.9,3490,199,SUP359,true
+SCK8200-S-GRN,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,S,Green,15.9,4391,158,SUP678,true
+SCK8200-M-BLK,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Black,15.9,2257,151,SUP873,true
+SCK8200-M-WHT,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,White,15.9,4522,192,SUP594,true
+SCK8200-M-GRY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Grey,15.9,4580,192,SUP595,true
+SCK8200-M-NVY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Navy,15.9,2512,197,SUP452,true
+SCK8200-M-BEI,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Beige,15.9,3261,85,SUP975,true
+SCK8200-M-RED,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Red,15.9,975,108,SUP557,true
+SCK8200-M-BLU,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Blue,15.9,1325,75,SUP319,true
+SCK8200-M-GRN,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,M,Green,15.9,2772,190,SUP728,true
+SCK8200-L-BLK,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Black,15.9,426,91,SUP498,false
+SCK8200-L-WHT,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,White,15.9,43,73,SUP943,true
+SCK8200-L-GRY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Grey,15.9,4917,161,SUP190,true
+SCK8200-L-NVY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Navy,15.9,1816,144,SUP181,true
+SCK8200-L-BEI,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Beige,15.9,3148,152,SUP728,true
+SCK8200-L-RED,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Red,15.9,2346,64,SUP892,true
+SCK8200-L-BLU,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Blue,15.9,4049,162,SUP110,true
+SCK8200-L-GRN,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,L,Green,15.9,4244,123,SUP299,true
+SCK8200-XL-BLK,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Black,15.9,4911,180,SUP628,true
+SCK8200-XL-WHT,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,White,15.9,1388,59,SUP468,true
+SCK8200-XL-GRY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Grey,15.9,2,90,SUP188,false
+SCK8200-XL-NVY,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Navy,15.9,3272,140,SUP785,true
+SCK8200-XL-BEI,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Beige,15.9,4801,101,SUP630,true
+SCK8200-XL-RED,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Red,15.9,562,73,SUP662,true
+SCK8200-XL-BLU,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Blue,15.9,4580,199,SUP456,true
+SCK8200-XL-GRN,Kindersocken Tier-Motiv 7er-Pack,Kinder,Socks,XL,Green,15.9,2265,107,SUP720,false

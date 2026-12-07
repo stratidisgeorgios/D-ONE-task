@@ -1,0 +1,26 @@
+order_id,customer_account_id,order_date,status,total_amount,delivery_street,delivery_postal_code,delivery_city,delivery_country
+ORD-FEA97EFB,CLT83579,2026-03-20,Pending,238.3,Mitschkegasse 12,55611,Amberg,DE
+ORD-A2DBF442,CLT91070,2026-06-03,Delivered,242.1,"Rotonda Romiti, 61",43011,Porchiano,IT
+ORD-759705BE,CLT95181,2026-09-21,Cancelled,888.0,avenue Josiane Carron 3,1216,OberRosselat,CH
+ORD-5CBB02F4,CLT15695,2025-12-09,Pending,435.1,Reichgasse 77,2670,Hainfeld,AT
+ORD-8446E474,CLT62581,2025-10-08,Cancelled,176.0,Yvesweg 916,3756,Stuivekenskerke,BE
+ORD-BE57D71F,CLT51347,2025-10-08,Confirmed,588.7,772 Abigail Islands,N40 8RR,North Kelly,GB
+ORD-CE0E3EE8,CLT42087,2026-07-24,Cancelled,190.5,avenue Monnet 81,1166,Robadey,CH
+ORD-35C12B39,CLT44718,2025-10-04,Delivered,568.8,boulevard de Diaz,38620,Leclercdan,FR
+ORD-73F73337,CLT32431,2026-02-13,Confirmed,198.0,Mina-Kaltenböck-Weg 5/7,2130,Leibnitz,AT
+ORD-F2D526D7,CLT11504,2026-04-22,Cancelled,707.8,Bartholomäus-Gehringer-Straße 561,31637,Weimar,DE
+ORD-E33B0541,CLT48427,2025-11-12,Pending,779.0,"2, avenue Margaux Pruvost",64237,ThomasVille,FR
+ORD-8FAE7A8A,CLT95909,2026-09-11,Confirmed,463.8,Helenadreef 216,4866,Jamioulx,BE
+ORD-E71D2630,CLT57447,2026-09-21,Confirmed,218.5,Eimerplatz 9-5,83339,Torgau,DE
+ORD-7C11727B,CLT65302,2026-09-06,Cancelled,314.0,rue de Paccot 651,9799,Marty (UR),CH
+ORD-88F4AD66,CLT86622,2026-01-16,Cancelled,501.9,"Stretto Coriolano, 6 Appartamento 33",21022,Rosia,IT
+ORD-48FE8B92,CLT65333,2026-08-07,Pending,425.1,rue Stéphanie Barbey 27,9386,Paschoud,CH
+ORD-20E114FD,CLT99166,2026-06-14,Pending,127.5,66 Morgan Center,M3 3QY,Port Gordon,GB
+ORD-12BA96E2,CLT38221,2026-03-17,Pending,655.9,Victoriadreef 816,5648IK,Zuidveen,NL
+ORD-5BCACD68,CLT55082,2025-10-06,Delivered,34.0,Bennylei 09,6798,Boom,BE
+ORD-CF89FAFA,CLT36062,2026-04-14,Confirmed,370.4,"318, boulevard Élise Antoine",12457,Benoit,FR
+ORD-86F2850D,CLT65302,2026-02-02,Cancelled,617.6,Sarahsteeg 78,4157,Wierde,BE
+ORD-305D4765,CLT39256,2026-09-19,Cancelled,259.0,Patriciaboulevard 4,9085,Saive,BE
+ORD-FAB670D7,CLT88172,2026-03-31,Pending,743.2,Emma-Neugebauer-Gasse 288,1133,Drosendorf-Zissersdorf 1,AT
+ORD-DFBCEFA7,CLT75435,2026-04-18,Confirmed,284.9,Matheo-Baier-Straße 0,2102,Sankt Pölten,AT
+ORD-491EEA6D,CLT52504,2026-05-02,Delivered,454.9,66 Yates Meadows,BA6 8AZ,Port Fionaton,GB
